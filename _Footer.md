@@ -1,1 +1,1 @@
-The aim of this project is to create a crypto token using Solidify and if needed other programming languages, to create a Crypto Wallet wallet in form of a website, and to create NFT for this crypto-based token. 
+# The aim of this project is to create a crypto token using Solidify and if needed other programming languages, to create a Crypto Wallet wallet in form of a website, and to create NFT for this crypto-based token. 
