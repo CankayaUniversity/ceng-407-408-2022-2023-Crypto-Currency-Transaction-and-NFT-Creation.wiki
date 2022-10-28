@@ -16,4 +16,5 @@ We believe that this project will teach us about the fundamentals of how blockch
 
 # Contents
 ***
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit?usp=sharing&ouid=117952843161145054741&rtpof=true&sd=true)
 * Literature Review
