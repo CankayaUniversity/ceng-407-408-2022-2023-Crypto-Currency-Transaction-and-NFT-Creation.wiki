@@ -23,6 +23,7 @@ There are many ways to control these online tokens in our favor. One of these me
 ***
 
 # _REFERENCES_
+***
 [[1]https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review,Abstract,1-24](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review)
 
 [[2]HIDAYATULLAH ARGHANDABI(2021),Yeni kripto para geliştirme yöntemi,43](https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp)
