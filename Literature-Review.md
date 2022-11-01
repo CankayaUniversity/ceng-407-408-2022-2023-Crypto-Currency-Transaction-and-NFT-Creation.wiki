@@ -15,7 +15,7 @@ Web 3.0 and Blockchain have entered our lives as the solution to this problem. P
 There are many ways to control these online tokens in our favor. One of these methods is the "Crypto wallet" which_ helps us to control our online money, just like a physical wallet holding our credit cards and money. But we can always lose our normal wallet or it might get stolen. Crypto wallets make sure that this does not happen to you.
 # _2. BLOCKCHAIN_
 ***
-# _3. CRYPTO CURRENCIES_
+# _3. CRYPTOCURRENCY_
 ***
 # _4. CRYPTO WALLETS_
 ***
