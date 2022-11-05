@@ -16,5 +16,9 @@ We believe that this project will teach us about the fundamentals of how blockch
 
 # Contents
 ***
-* [Project Work Plan](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit?usp=sharing&ouid=117952843161145054741&rtpof=true&sd=true)
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Project-Work-Plan)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Literature-Review)
+
+# Other Links
+***
+* [Project Work Plan Direct Link](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit#gid=352128082)
