@@ -75,18 +75,18 @@ The cryptocurrency known as Binance Coin, which trades under the sign BNB, is a 
 ***
 # _5. NFTs_
 ***
-# WHAT IS NFT AND HOW DID IT COME ABOUT?
+## _5.1 NFT DEFINITION AND HISTORY_
 NFTs, known as non-fungible tokens, are digital assets and a unit of data stored on the blockchain that are not interchangeable because they are unique. NFTs are digital artifacts such as photos, videos, and GIFs. NFTs, which have been talked about recently, first made their name with Cripto Punks in 2017 and started to appear officially with Pixel Art projects. NFTs, which lost their popularity until 2020, came to the fore again with the works of the artist known as Beeple. NFT trading has become widespread as artists have the opportunity to work efficiently during the pandemic days and transfer their art to digital media by making use of technology. Immutable tokens, namely NFTs, are the digital equivalent of works in the physical world. If we need to give examples of NFTs, products that are artistic works in the digital environment, sports cards and popular world pieces can be given as examples. These immutable virtual coins are copyrighted by virtue of their nature, and an artist can earn passive income by selling their work. NFTs are certificates that are linked to unique digital assets on the blockchain to protect their uniqueness and ensure the tangible rights of buyers are protected. Thanks to this system, it is impossible to copy, disassemble or change them. In this way, NFTs are ensured to be unique and add originality to the work.
 These assets, usually built on the Ethereum infrastructure, the most well-known altcoin, are created according to digital standards such as ERC-71 and ERC-1155. In addition to the Ethereum infrastructure, the makers of EOS, Neo and Tron have added trading diversity with their own coins to encourage NFT construction. Nowadays, it is possible to buy and sell with many cryptocurrencies.
 
-# NFT USAGE AREAS
+## _5.2 AREAS IT IS USED_
 The usage area of NFT has a growing market in the virtual environment. If we need to talk about these markets, we can talk about various fields such as games, music, cinema and sports. For example, the slam dunk card of the famous NBA player Lebron James has become a work of art as NFT and is sold for $ 208,000. People who want to buy this NFT can have this NFT after paying this fee. Later, if he wants to resell this work, he can resell it to his fans at the price he has determined. Thanks to this cycle, prices are constantly changing, and they can rise to extremes or decrease in rare cases.
 In the game category, people can earn NFT by playing the games prepared by the producer companies and trade between each other. In the music category, the works of music groups and popular artists can also be sold in NFT. For example, rock bands like King of Leon and Lil Pump are examples. In the branches of Cinema and Sports, some frames from the movies were turned into NFT and to give an example from our country, Cem Yılmaz offered the handmade drawings of the characters he played as NFT today.
 
-# NFT SECURITY
+## _5.3 SECURITY_
 Crypto wallets are used to secure NFT. Examples of these wallets are hot (software) and cold (hardware) wallets. The type of wallet most used by NFT markets are hot wallets. These wallets are special software wallets created for your personal accounts and are very easy to use. Cold wallets, on the other hand, are not preferred, but nowadays they are available to those who use this type of wallet for NFT. Both wallets are trustworthy and your NFTs are kept with private keys.
 
-# ADVANTAGES AND DISADVANTAGES OF NFT SYSTEM
+## _5.4 ADVANTAGES AND DISADVANTAGES_
 By creating NFT, you can produce your own works of art and can easily buy and sell well-known works in the virtual environment and earn passive income from it. Since these works are uniquely stored in the digital environment, they offer a secure shopping system. Consuming a lot of electricity to produce NFT can be shown as the only disadvantage of this work, but it is aimed to eliminate this problem with the incentive of electricity generation.
 
 # _REFERENCES_
