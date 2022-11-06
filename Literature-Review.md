@@ -75,7 +75,7 @@ The cryptocurrency known as Binance Coin, which trades under the sign BNB, is a 
 ***
 A cryptocurrency wallet is an account with software, hardware, and the owner's private key that may be used to purchase, sell, and (in most cases) sign transactions for the NFTs that were introduced to the world with the first cryptocurrency, Bitcoin. On a blockchain, private keys serve as account identifiers. By facilitating peer-to-peer connection (the protocol used to distribute data between user computers serving from two or more server computers), users are able to swap bitcoins thanks to this identification.
 Public and private keys are necessary in order to access a wallet address. Asymmetric cryptography is the use of two separate keys to open a wallet. Public and private keys are present in all crypto wallets.
-_## Types of cryptocurrency wallets_
+## _Types of cryptocurrency wallets_
 ### _Custodial (Hosted)_ 
 to store things. It provides storage in this type of storage system, but wallet services are provided by a central company, such as a cryptocurrency exchange. Even though it requires less responsibility, this system involves delegating control to another party.
 For instance, to transmit funds from a storage wallet, a user would simply log in with a username and password, enter the recipient's public key, and leave the recipient's business to enter the recipient's secret password. The user is given a very straightforward answer as a result, but there is also an increased level of risk.
