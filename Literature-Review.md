@@ -30,7 +30,8 @@ More cryptocurrencies are developed every day since it is the future of secure p
 ## _3.2. IMPORTANCE_
 ***
 * These tokens are decentralized (decentralization means that the item is not controlled by governments, companies, and individuals).
-* Cryptocurrencies can help make financial transactions less complicated. Additionally, they might make financial systems more transparent and less corrupt.
+* Cryptocurrencies can help make financial transactions less complicated. 
+* They can make financial systems more transparent and less corrupt.
 
 ## _3.3. RELATED WORK_
 ***
