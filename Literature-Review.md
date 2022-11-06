@@ -89,7 +89,7 @@ Crypto wallets are used to secure NFT. Examples of these wallets are hot (softwa
 ## _5.4 ADVANTAGES AND DISADVANTAGES_
 By creating NFT, you can produce your own works of art and can easily buy and sell well-known works in the virtual environment and earn passive income from it. Since these works are uniquely stored in the digital environment, they offer a secure shopping system. Consuming a lot of electricity to produce NFT can be shown as the only disadvantage of this work, but it is aimed to eliminate this problem with the incentive of electricity generation.
 
-# _REFERENCES_
+# _6. REFERENCES_
 ***
 [[1]https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review,Abstract,1-24](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review)
 
