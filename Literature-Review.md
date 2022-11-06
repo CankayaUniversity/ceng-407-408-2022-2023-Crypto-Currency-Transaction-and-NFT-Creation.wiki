@@ -90,9 +90,9 @@ By creating NFT, you can produce your own works of art and can easily buy and se
 
 [[12]https://www.fool.com/investing/stock-market/market-sectors/financials/cryptocurrency-stocks/types-of-cryptocurrencies/](https://www.fool.com/investing/stock-market/market-sectors/financials/cryptocurrency-stocks/types-of-cryptocurrencies/)
 
-_[[13]https://www.artopol.com/sayfa/nedir-bu-nft)_
+[[13]https://www.artopol.com/sayfa/nedir-bu-nft](https://www.artopol.com/sayfa/nedir-bu-nft)
 
-_[[14]https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir)_
+[[14]https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir)_
 
 [[15]https://en.wikipedia.org/wiki/Non-fungible_token)
 
