@@ -17,6 +17,32 @@ There are many ways to control these online tokens in our favor. One of these me
 ***
 # _3. CRYPTOCURRENCY_
 ***
+The purpose of cryptocurrencies is to serve as a medium of exchange for money in order to safeguard financial transactions, restrict the production of new ones, and confirm the transfer of assets. In an attempt to replace traditional currencies with a more secure alternative, cryptocurrencies were developed. It belongs to the family of virtual currencies as well.
+## _3.1. HISTORY_ 
+***
+In 1980, American cryptographer David Chaum invented Digital Cash, which mostly needed cryptography to verify and secure different transactions. After this, the idea of cryptocurrency was mentioned in 1989. During the early 1990s, these cryptographic protocols started to get developed which created the possibility for the creation of a decentralized digital currency.
+
+The rise of cryptocurrency, however, started in October 2008, when an anonymous figure named "Satoshi Nakamoto" released a paper called " Bitcoin: A Peer-to-Peer Electronic Cash System" [[1]](https://bitcoin.org/bitcoin.pdf). This paper was important because this paper talked about how to create a digital currency with no connection to any companies or any individuals/groups. This was important because this article was talking about a new and unchangeable type of money, which enabled a new way for safer transactions with no chance of tampering.
+
+In 2013 a new and unique idea for a blockchain named Ethereum was mentioned by Vitalik Buterin. After collecting funds for this project in 2014, Ethereum finally got developed in 2015. This new Blockchain also came along with its own crypto token named "Ether" [[3]](https://tr.wikipedia.org/wiki/Ethereum#:~:text=Ethereum%2C%2030%20Temmuz%202015'te,taraf%C4%B1ndan%20%C3%BCretilen%20kripto%20para%20birimidir.).
+
+More cryptocurrencies are developed every day since it is the future of secure payments [(ex. El Salvador switches its national currency to Bitcoin, in 2021)](https://finance.yahoo.com/news/el-salvadors-bitcoin-experiment-stroke-204519474.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAANGvtf_Ak1ImcvCsPh11D0EX-hmtwLhbqHBVz-f7hGScwD5IZtuzhgYuuGzJ67BqUdC9fn6LIHWBnWxXw-1OVkaJN7tDbfupXRkzYhabNROUGYCZ7GtwWzL34uAe10SGqUAbJj426h9OJvU9ISJt7MP5jba2PKLBVW6PAj8ndmH5) and a field to which investors continuously contribute. 
+## _3.2. IMPORTANCE_
+***
+* These tokens are decentralized (decentralization means that the item is not controlled by governments, companies, and individuals).
+* Cryptocurrencies can help make financial transactions less complicated. Additionally, they might make financial systems more transparent and less corrupt.
+
+## _3.3. RELATED WORK_
+***
+### _3.3.1. BITCOIN (BTC)_
+Bitcoin is a decentralized, peer-to-peer online form of payment. At the time these two concepts were first mentioned by Satoshi Nakamoto, hence they were not tested at all. 
+Bitcoins can perform anything a physical currency (paper money) can perform. The difference is that this digital currency isn't connected to any governments, individuals, or companies. It gives people the advantage to complete their transactions which only benefits these people, not a third-party group.
+### _3.3.2. ETHEREUM (ETH)_
+Ethereum or Ether is a cryptocurrency that operates in the Ethereum Blockchain, which works using blockchain technology to create smart contracts and other decentralized applications. As a result, Ethereum is both a cryptocurrency and a software development sandbox.[9]
+### _3.3.3. TETHER (₮, USDT)_
+This currency was founded by Tether Limited, in July 2014. Its first name was RealCoin, which got changed to Tether in November 2014. The Unique thing about this currency is that, it is stable, hence it is called a "Stable Coin" too. The value of a _stable cryptocurrency_ is tied to a "stable" reserve asset, such as US dollars or gold. Tether's value was stabilized at 1 American Dollar. [[8]](https://tr.wikipedia.org/wiki/Tether_(kripto_para_birimi))
+### _3.3.4. BINANCE COIN (BNB)_
+The cryptocurrency known as Binance Coin, which trades under the sign BNB, is a product of the Binance exchange. With a $7.6 billion trading volume as of Q2 2022, Binance Exchange is the biggest cryptocurrency exchange globally.
 # _4. CRYPTO WALLETS_
 ***
 # _5. NFTs_
