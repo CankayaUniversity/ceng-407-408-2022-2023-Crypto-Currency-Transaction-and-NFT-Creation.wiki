@@ -76,7 +76,7 @@ The cryptocurrency known as Binance Coin, which trades under the sign BNB, is a 
 A cryptocurrency wallet is an account with software, hardware, and the owner's private key that may be used to purchase, sell, and (in most cases) sign transactions for the NFTs that were introduced to the world with the first cryptocurrency, Bitcoin. On a blockchain, private keys serve as account identifiers. By facilitating peer-to-peer connection (the protocol used to distribute data between user computers serving from two or more server computers), users are able to swap bitcoins thanks to this identification.
 Public and private keys are necessary in order to access a wallet address. Asymmetric cryptography is the use of two separate keys to open a wallet. Public and private keys are present in all crypto wallets.
 _## Types of cryptocurrency wallets_
-### _Cusdodital (Hosted)_ 
+### _Custodial (Hosted)_ 
 to store things. It provides storage in this type of storage system, but wallet services are provided by a central company, such as a cryptocurrency exchange. Even though it requires less responsibility, this system involves delegating control to another party.
 For instance, to transmit funds from a storage wallet, a user would simply log in with a username and password, enter the recipient's public key, and leave the recipient's business to enter the recipient's secret password. The user is given a very straightforward answer as a result, but there is also an increased level of risk.
 
@@ -84,7 +84,7 @@ For instance, to transmit funds from a storage wallet, a user would simply log i
 Software and hardware wallets are both types of digital wallets. The software wallet is an application that may be used on a user's computer or web browser and is used to buy, sell, and transfer Nfts and cryptocurrencies.
 A hardware wallet is a physical device that is physically connected to a computer. It is the best option for secure storage because it is not always connected to the computer and browser, but it is less suitable for fast or frequent transactions.Different wallets support various blockchains, but not all wallets support NFTs.
 
-### _Non-custodial_ 
+### _Non-Custodial_ 
 These wallets do not require outsourcing, giving you complete control. It offers strong protection against cyber attacks while also denying access to anyone other than the user, as long as the private key information is kept secure.
 The private key, on the other hand, imposes a critical responsibility on the owner.
 
