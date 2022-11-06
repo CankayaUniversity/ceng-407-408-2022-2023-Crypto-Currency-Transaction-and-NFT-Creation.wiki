@@ -92,13 +92,13 @@ By creating NFT, you can produce your own works of art and can easily buy and se
 
 [[13]https://www.artopol.com/sayfa/nedir-bu-nft](https://www.artopol.com/sayfa/nedir-bu-nft)
 
-[[14]https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir)_
+[[14]https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir](https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir)
 
-[[15]https://en.wikipedia.org/wiki/Non-fungible_token)
+[[15]https://en.wikipedia.org/wiki/Non-fungible_token](https://en.wikipedia.org/wiki/Non-fungible_token)
 
-[[16]https://academy.binance.com/en/articles/who-is-nft-artist-beeple-and-why-is-he-famous/)
+[[16]https://academy.binance.com/en/articles/who-is-nft-artist-beeple-and-why-is-he-famous/](https://academy.binance.com/en/articles/who-is-nft-artist-beeple-and-why-is-he-famous/)
 
-[[17]https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft)
+[[17]https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft](https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft)
 
 
 
