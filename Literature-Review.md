@@ -23,12 +23,18 @@ Blockchain doesn't have a centralized system. Data in the blockchain can be pene
 ### _What Does Blockchain Technology Do?_
 Blockchain technology offers data sequestration with the capability to securely store the information it contains. In order to change the data contained then, you need to get a blessing from other blocks. This activates the evidence medium as much as the number of blocks. therefore, the system ensures that the data is safe by precluding any good or vicious action that may come from the outdoors. 
 ### _What Are the Uses of Blockchain?_
-Blockchain technology has a structure and function that can be used in numerous different sectors. They are the main sectors where this technology is extensively used: 
+Blockchain technology has a structure and function that can be used in numerous different sectors. They are the main sectors where this technology is extensively used:
+ 
 Crypto Currency,
+
 Public sector,
+
 Fiscal sector,
+
 Energy sector,
+
 Health sector,
+
 and Supply chain. 
 ##  _2.1 HISTORY_
 ***
