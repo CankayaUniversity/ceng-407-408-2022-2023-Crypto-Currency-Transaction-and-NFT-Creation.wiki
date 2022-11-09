@@ -96,6 +96,23 @@ According to Reason, an IBM study from September 2016 found that more institutio
 This technology has the potential to speed up back-office settlement systems, which is why banks are interested in it. The institutional understanding that the blockchain industry is essentially the foundation of a completely new financial industry, with all the consequences that involves, has risen as the sector approaches early maturity.Banks like UBS are creating brand-new blockchain research labs to investigate how blockchain technology might be applied to financial services to improve efficiency and cut costs.German bank Berenberg thinks blockchain is a "overhyped technology" with lots of "proof of concept," but also with many obstacles to overcome and few successes.Along with initial coin offerings, blockchain has also given rise to a new class of digital assets known as security token offerings (STOs), also known as digital security offerings (DSOs) (ICOs).STO/DSOs are used to represent both conventional assets like stock in a corporation and more novel assets like intellectual property, real estate, works of art, or specific products. They can be traded on either a private or public, regulated stock market. In this area, a number of businesses are operating, offering services for compliant tokenization, private STOs, and public STOs.
 ### Games
 ***
+Video games have made money using blockchain technology, including cryptocurrencies and immutable tokens (NFTs). In-game customisation choices, such as character skins or other in-game products, are common in live service games. These items can be earned or purchased from other players using in-game currency. Since some nations consider video games to be equivalent to gambling and can lead to gray market issues like skin gambling, publishers frequently forbid players from making real money from games. However, several games also enable trade of virtual objects for real world currency. avoided. Players frequently have the option to exchange these in-game products for cryptocurrency, which can later be converted into real money, in blockchain games.The first game to use blockchain technology was CryptoKitties, which was published in November 2017. The user used Ethereum to purchase NFTs, which each consisted of a virtual pet that they could breed with other NFTs to produce children with new NFT traits. In December 2017, a virtual pet in the game sold for more than $100,000, garnering media attention. A substantial bottleneck on the Ethereum network was caused by the fact that in the beginning of 2018, almost 30% of all Ethereum transactions were for gaming-related purposes, and CryptoKitties also addressed the [clarification needed] scalability concerns for gaming on Ethereum.Since these games tended to focus on using blockchain for speculation rather than more conventional game formats that gave little appeal to most players, there was not much success in video games using blockchain in the early 2020s. These games also carry a significant risk for investors because it might be impossible to estimate their revenue. Axie Infinity's modest success and business ambitions for metaverse material during the COVID-19 pandemic have increased interest in the area, nonetheless. In the second half of 2021, a concept known as "GameFi" will likely be supported by blockchain money and refer to the junction of video games and finance. Future plans for many significant publishers, including Take Two Interactive, Electronic Arts, and Ubisoft, are being seriously considered.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
