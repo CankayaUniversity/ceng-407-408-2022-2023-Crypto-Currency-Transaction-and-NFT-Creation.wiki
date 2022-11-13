@@ -23,3 +23,4 @@ We believe that this project will teach us about the fundamentals of how blockch
 # Other Links
 ***
 * [Project Work Plan Direct Link](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit#gid=352128082)
+* [Project Web Page Direct Link](https://tankarabudak.wixsite.com/finalproject)
