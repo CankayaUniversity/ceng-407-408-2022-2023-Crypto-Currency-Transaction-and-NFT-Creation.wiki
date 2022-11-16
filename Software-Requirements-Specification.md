@@ -1,7 +1,8 @@
 # 1. INTRODUCTION
 ***
 ## Purpose
- This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the simulation. This document explains how concerns of the stakeholders are met.
+Our project aims on creating a new Cryptocurrency, A Crypto wallet web application, and our own NFTs (if possible, tradeable with our own tokens).
+We believe that this project will teach us about the fundamentals of how blockchains and cryptocurrencies work and how these new technologies are developed. This document includes detailed information about the requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the simulation. This document explains how the concerns of the stakeholders are met.
 ## Scope of Project
 ## Glossary
 ## Overview of the Document
