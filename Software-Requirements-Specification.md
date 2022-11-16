@@ -27,8 +27,6 @@ NFTs are tokens that we can use to represent ownership of unique items. NFT stan
 ## Functional Requirements 
 ### Profile Management Use Case 
 ### Options Menu Use Case for Setting 
-### Training Mode Use Case 
-### Battlefield Mode Use Case 
 ## Performance Requirement 
 ## Software System attributes 
 ### Portability 
