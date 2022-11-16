@@ -1,8 +1,7 @@
 # 1. INTRODUCTION
 ***
 ## Purpose
-Our project aims on creating a new Cryptocurrency, A Crypto wallet web application, and our own NFTs (if possible, tradeable with our own tokens).
-We believe that this project will teach us about the fundamentals of how blockchains and cryptocurrencies work and how these new technologies are developed. This document includes detailed information about the requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the simulation. This document explains how the concerns of the stakeholders are met.
+This document contains information about creating a new Crypto-currency, A Crypto wallet web application, and NFTs. This project includes information about the fundamentals of how blockchains and cryptocurrencies work and how these new technologies are developed. This document includes detailed information about the requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the crypto wallet.
 ## Scope of Project
 ## Glossary
 ## Overview of the Document
