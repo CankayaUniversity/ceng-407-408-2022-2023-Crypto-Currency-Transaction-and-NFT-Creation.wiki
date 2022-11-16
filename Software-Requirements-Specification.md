@@ -5,7 +5,7 @@ This document contains information about creating a new Crypto-currency, A Crypt
 ## Scope of Project
 Crypto-currency is just like a regular currency(a unit of storage, account, and a means of exchange) but in a digital platform and accepted universally. Cryptocurrencies do not have a central issuing or regulating authority, instead using a decentralized system(Web 3.0) to record transactions and issue new units. Cryptocurrencies run on a distributed public ledger called blockchain, a record of all transactions updated and held by currency holders.
 
-A cryptocurrency wallet is something that holds your private keys. It could be a purpose-built device (hardware wallet), an app on your PC or smartphone, or even a piece of paper. Wallets are the interface most users will trust to interact with a cryptocurrency network. Different types will offer different types of functionality, and a paper wallet cannot sign transactions or display current prices in currency.
+A Crypto-currency wallet is where you keep your private keys. It could be a dedicated device (hardware wallet), an app on your computer or smartphone, or even a piece of paper. Most users will rely on wallets to interact with a cryptocurrency network. Different types will provide varying levels of functionality, and a paper wallet cannot sign transactions or display current currency prices.
 
 NFTs are tokens that we can use to represent ownership of unique items. NFT stands for non-fungible token. Non-fungible is an economic term that you could use to describe things. These things are not interchangeable with other items because they have unique properties.
 ## Glossary
