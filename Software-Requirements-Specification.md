@@ -9,7 +9,6 @@ A Crypto-currency wallet is where you keep your private keys. It could be a dedi
 
 NFTs are tokens that we can use to represent ownership of unique items. NFT stands for non-fungible token. Non-fungible is an economic term that you could use to describe things. These things are not interchangeable with other items because they have unique properties.
 ## Glossary
-## Overview of the Document
 # 2. OVERALL DESCRIPTION
 ***
 ## Product Perspective
