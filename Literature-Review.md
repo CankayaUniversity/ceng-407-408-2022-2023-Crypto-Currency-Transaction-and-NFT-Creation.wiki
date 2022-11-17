@@ -233,6 +233,18 @@ https://www.kaspersky.com/resource-center/definitions/what-is-cryptocurrency
 
 https://www.datadriveninvestor.com/2019/09/10/will-cryptos-replace-fiat-currencies-in-the-long-run/
 
+https://tr.wikipedia.org/wiki/Kripto_para_c%C3%BCzdan%C4%B1
+
+https://opensea.io/learn/what-is-crypto-wallet
+
+https://shiftdelete.net/kripto-parada-sicak-ve-soguk-cuzdan-nedir
+
+https://opensea.io/learn/what-is-crypto-wallet
+
+[https://www.coindesk.com/learn/custodial-wallets-vs-non-custodial-crypto-wallets/]
+
+
+
 
 
 
