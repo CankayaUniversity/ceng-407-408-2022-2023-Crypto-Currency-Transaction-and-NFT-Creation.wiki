@@ -9,6 +9,54 @@ A Crypto-currency wallet is where you keep your private keys. It could be a dedi
 
 NFTs are tokens that we can use to represent ownership of unique items. NFT stands for non-fungible token. Non-fungible is an economic term that you could use to describe things. These things are not interchangeable with other items because they have unique properties.
 ## Glossary
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>TERM</th>
+    <th>DEFINITION</th>
+  </tr>
+  <tr>
+    <td>Blockchain</td>
+    <td>Blockchain is a method of recording information that makes it impossible or difficult for the system to be changed, hacked, or manipulated.</td>
+   
+  </tr>
+   <tr>
+    <td>Web 3.0</td>
+    <td>The third generation of the internet focused on decentralization and semantic learning.</td>
+    
+  </tr>
+  <tr>
+    <td>Cyrpto-Currency</td>
+    <td>A Cryptocurrency is just like a normal currency(a unit of storage and account and a means of exсhаnge) but in a digital platform and accepted universally.</td>
+   
+  </tr>
+  <tr>
+    <td>Cyrpto Wallet</td>
+    <td>A cryptocurrency wallet is an account with software, hardware, and the owner's private key that may be used to purchase, sell, and (in most cases) sign transactions for the NFTs that were introduced to the world with the first cryptocurrency, Bitcoin.</td>
+   
+  </tr>
+  <tr>
+    <td>Hot Wallet</td>
+    <td>Hot wallets are cryptocurrency wallets that are connected to the internet.</td>
+   
+  </tr>
+  <tr>
+    <td>Non-Fungible Tokens (NFT's)</td>
+    <td>NFTs are digital assets and a unit of data stored on the blockchain that are not interchangeable because they are unique.</td>
+    
+  </tr>
+ 
+</table>
+
+</body>
+</html>
+
 
 # 2. OVERALL DESCRIPTION
 ***
