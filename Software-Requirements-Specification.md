@@ -13,6 +13,7 @@ NFTs are tokens that we can use to represent ownership of unique items. NFT stan
 # 2. OVERALL DESCRIPTION
 ***
 ## Product Perspective
+A digital currency that enables people to transfer value via the internet. The 3 major aspects of this project will proceed crypto-currency, crypto wallets, and NFT's.The basic idea behind crypto-currencies is to create a secure financial system that allows for decentralized transactions (blockchain). Crypto-currency wallets offer a simple interface for managing users' crypto balances and storing public and private keys.They also support blockchain-based cryptocurrency transfers. An immutable token (NFT) is a type of blockchain cryptographic token that represents a unique asset.Because NFT's are not interchangeable, they can be used as digital proof of authenticity and ownership.The goal of this project is to grow it by focusing on blockchain, crypto-currency, a crypto wallet, and NFT in general.
 ### Development Methodology
 ## User Characteristic
 ### Participants
