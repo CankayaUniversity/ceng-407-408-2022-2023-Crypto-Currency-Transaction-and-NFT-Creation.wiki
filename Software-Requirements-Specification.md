@@ -1,14 +1,14 @@
 # 1. INTRODUCTION
 ***
-## Purpose
+## 1.1.Purpose
 This document contains information about creating a new Crypto-currency, A Crypto wallet web application, and NFTs. This project includes information about the fundamentals of how blockchains and cryptocurrencies work and how these new technologies are developed. This document provides detailed information about the requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the crypto wallet.
-## Scope of Project
+## 1.2.Scope of Project
 Crypto-currency is just like a regular currency(a unit of storage, account, and a means of exchange) but in a digital platform and accepted universally. Cryptocurrencies do not have a central issuing or regulating authority, instead using a decentralized system(Web 3.0) to record transactions and issue new units. Cryptocurrencies run on a distributed public ledger called blockchain, a record of all transactions updated and held by currency holders.
 
 A Crypto-currency wallet is where you keep your private keys. It could be a dedicated device (hardware wallet), an app on your computer or smartphone, or even a piece of paper. Most users will rely on wallets to interact with a cryptocurrency network. Different types will provide varying levels of functionality, and a paper wallet cannot sign transactions or display current currency prices.
 
 NFTs are tokens that we can use to represent ownership of unique items. NFT stands for non-fungible token. Non-fungible is an economic term that you could use to describe things. These things are not interchangeable with other items because they have unique properties.
-## Glossary
+## 1.3.Glossary
 <!DOCTYPE html>
 <html>
 <head>
@@ -60,9 +60,9 @@ NFTs are tokens that we can use to represent ownership of unique items. NFT stan
 
 # 2. OVERALL DESCRIPTION
 ***
-## Product Perspective
+## 2.1.Product Perspective
 A digital currency that enables people to transfer value via the internet. The 3 major aspects of this project will proceed crypto-currency, crypto wallets, and NFT's.The basic idea behind crypto-currencies is to create a secure financial system that allows for decentralized transactions (blockchain). Crypto-currency wallets offer a simple interface for managing users' crypto balances and storing public and private keys.They also support blockchain-based cryptocurrency transfers. An immutable token (NFT) is a type of blockchain cryptographic token that represents a unique asset.Because NFT's are not interchangeable, they can be used as digital proof of authenticity and ownership.The goal of this project is to grow it by focusing on blockchain, crypto-currency, a crypto wallet, and NFT in general.
-### Development Methodology
+### 2.1.1.Development Methodology
 We have intended to develop the project using agile methodology, which is an iterative development-based software development methodology.Agile methodology promotes continuous development and testing iteration throughout the software development process.Agile is a term used to describe development methodologies that involve group members participation, learning, and improvement.This method enables the group to cooperate quickly and efficiently. This increased focus is beneficial in minimizing the overall risks associated with software development.Given these steps, the agile method is the best fit for the project we are working on.
 
 #### Agile Methodology Principles: 
@@ -70,9 +70,9 @@ We have intended to develop the project using agile methodology, which is an ite
 * Changing requirements must be implemented in order for the created product to maintain its competitive advantage.
 * Developers must collaborate throughout the project, and face-to-face communication is the most effective way to transfer knowledge.
 * The best product is generally produced by a group with enhanced organizational skills.
-## User Characteristic
-### Participants
-### Admin 
+## 2.2.User Characteristic
+### 2.2.1.Participants
+### 2.2.2Admin 
 # 3. REQUIREMENTS SPECIFICATION
 *** 
 ## External Interface Requirements 
