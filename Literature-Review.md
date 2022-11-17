@@ -221,6 +221,17 @@ By creating NFT, you can produce your own works of art and can easily buy and se
 
 [[17]https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft](https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft)
 
+https://cointelegraph.com/blockchain-for-beginners/a-step-by-step-beginners-guide-to-creating-your-first-cryptocurrency-token/amp
+
+https://www.nerdwallet.com/article/investing/cryptocurrency
+
+https://www.simplilearn.com/tutorials/blockchain-tutorial/blockchain-technology#what_is_blockchain_technology
+
+https://ethereum.org/en/nft/
+
+https://www.kaspersky.com/resource-center/definitions/what-is-cryptocurrency
+
+https://www.datadriveninvestor.com/2019/09/10/will-cryptos-replace-fiat-currencies-in-the-long-run/
 
 
 
