@@ -93,4 +93,8 @@ We have intended to develop the project using agile methodology, which is an ite
 ## Safety Requirement 
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
+
+https://www.guru99.com/agile-scrum-extreme-testing.html
+
+https://lucidspark.com/blog/what-is-agile-methodology
 *** 
