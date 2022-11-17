@@ -241,7 +241,7 @@ https://shiftdelete.net/kripto-parada-sicak-ve-soguk-cuzdan-nedir
 
 https://opensea.io/learn/what-is-crypto-wallet
 
-[https://www.coindesk.com/learn/custodial-wallets-vs-non-custodial-crypto-wallets/]
+https://www.coindesk.com/learn/custodial-wallets-vs-non-custodial-crypto-wallets/
 
 
 
