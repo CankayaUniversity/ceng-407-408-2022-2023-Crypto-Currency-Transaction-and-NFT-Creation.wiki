@@ -85,4 +85,5 @@ A digital currency that enables people to transfer value via the internet. The 3
 ### Scalability 
 ## Safety Requirement 
 # 4. REFERENCES
+https://en.wikipedia.org/wiki/Solidity
 *** 
