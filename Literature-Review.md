@@ -8,6 +8,21 @@ Crypto-currency are a groundbreaking new technology, which has more than 10000 t
 We also wanted to code the other side of these transactions, the products. NFT is like a crypto token, what makes it special is that these crypto tokens represent a valuable being other than the average crypto-tokens. These tokens are unique and are owned by an individual. There are many ways to create an NFT. A rare playing card from your collection, A rare painting, and many more are currently available. So we also want to create our own NFTs in this project.
 
 Keywords: Blockchain, Crypto Tokens, Crypto-currency, NFT, Crypto Wallets
+
+
+_ÖZET_
+***
+Blockchain, web'i kullanırken bilgilerimizin güvenliğini sağlar. Bu Blockchain teknolojisi ile aynı anda kullanılan birçok özellik vardır.
+Üzerinde çalışmak istediğimiz teknoloji, kripto para birimi alanıdır.
+Kripto para birimleri, Blockchain alanındaki ileri gelişmeler sayesinde farklı alanlarda kullanılan ve 10000'den fazla türü olan çığır açan yeni bir teknolojidir. [[1]](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review). Ayrıca bu belirteçleri kullanmak için birçok uygulama var. Çalışmak istediğimiz kripto cüzdanlar, bu çevrimiçi cüzdanlar para birimlerimizi güvence altına almak ve ayrıca bu cüzdanları kullanarak dijital ve fiziksel ürünler satın almak için kullanılır.
+Biz de bu süreçlerin diğer tarafı olan ürünleri kodlamak istedik. NFT bir kripto jetonu gibidir, onu özel kılan şey, bu kripto jetonlarının ortalama kripto jetonları dışında değerli bir varlığı temsil etmesidir. Bu belirteçler benzersizdir ve bir kişiye aittir. Bir NFT oluşturmanın birçok yolu vardır. Nadir bir oyun kartı, Nadir bir resim ve koleksiyonunuzdan çok daha fazlası artık mevcut. Bu nedenle bu projede kendi NFT'lerimizi oluşturmak istiyoruz.
+
+Anahtar Kelimeler: Blockchain, Crypto Tokens, Crypto-currency, NFT, Crypto Wallets
+
+
+
+
+
 # _1. INTRODUCTION_
 ***
 Blockchain and web 3.0 are areas that are important and invested in today. There are currently 3 web versions. Web 1.0 was a system where users could only read information from websites. Web 2.0 allowed these users to both add entries and read data from these websites. In response, the site founders accessed people's personal data on these sites. This is where the problem of Web 2.0 comes in. Website users had to trust the website owner to protect their information, but the website owner can abuse this trust by any means.
