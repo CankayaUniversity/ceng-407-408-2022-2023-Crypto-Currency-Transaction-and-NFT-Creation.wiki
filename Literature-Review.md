@@ -10,7 +10,7 @@ We also wanted to code the other side of these transactions, the products. NFT i
 Keywords: Blockchain, Crypto Tokens, Crypto-currency, NFT, Crypto Wallets
 
 
-#_ÖZET_
+# _ÖZET_
 ***
 Blockchain, web'i kullanırken bilgilerimizin güvenliğini sağlar. Bu Blockchain teknolojisi ile aynı anda kullanılan birçok özellik vardır.
 Üzerinde çalışmak istediğimiz teknoloji, kripto para birimi alanıdır.
