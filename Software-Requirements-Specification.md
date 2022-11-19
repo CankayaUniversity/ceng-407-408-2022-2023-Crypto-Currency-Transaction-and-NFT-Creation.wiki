@@ -69,7 +69,7 @@ We have intended to develop the project using agile methodology, which is an ite
 * User satisfaction requires continuous software development.
 * Changing requirements must be implemented in order for the created product to maintain its competitive advantage.
 * Developers must collaborate throughout the project, and face-to-face communication is the most effective way to transfer knowledge.
-* The best product is generally produced by a group with enhanced organizational skills.
+* The best product is generally produced by a group with enhanced organizational and communication skills.
 ## 2.2.User Characteristic
 ### 2.2.1.Participants
 ### 2.2.2Admin 
