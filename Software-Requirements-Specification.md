@@ -84,7 +84,9 @@ We have intended to develop the project using agile methodology, which is an ite
 Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any admins because they are not a website or a system.
 # 3. REQUIREMENTS SPECIFICATION
 *** 
-## 3.1 External Interface Requirements 
+## 3.1 External Interface Requirements
+
+The user interface will be any web browser for the crypto wallet.
 ### 3.1.1 User interfaces
 ### 3.1.2 Hardware interfaces 
 ### 3.1.3 Software interfaces 
