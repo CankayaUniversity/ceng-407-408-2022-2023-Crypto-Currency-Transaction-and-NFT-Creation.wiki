@@ -115,6 +115,7 @@ Since the system will operate online, it supports all web browsers. For storing 
 * Users can set options such as currency and time zone from the options section.
 * If a user wishes to change their password, confirmation via e-mail is required. The link in the e-mail is used to reset the password.
 * For account security, when users log in from different devices, an e-mail notification is sent to the account owner. The devices section of the user account contains information such as location, device, time, and date.
+* Users are given the right to delete their account.
 
 
 ## 3.3.Performance Requirement 
