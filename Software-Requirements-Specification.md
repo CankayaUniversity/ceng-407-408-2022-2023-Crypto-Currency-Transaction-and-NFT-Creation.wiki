@@ -80,6 +80,7 @@ We have intended to develop the project using agile methodology, which is an ite
 * During the registration process, the system requests a front and back ID or driver's license photo in jpeg, png, or pdf format.
 * Users must scan their faces from the computer camera in a bright atmosphere after uploading their login details.
 * Users must have a bank account in their own name, and the iban provided by the system can only transact with the iban of the user's bank account on their behalf.
+* Users must know English
 ### 2.2.2.Admin 
 
 Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any admins because they are not a website or a system.
