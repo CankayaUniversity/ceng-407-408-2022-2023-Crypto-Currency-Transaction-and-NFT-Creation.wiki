@@ -107,6 +107,7 @@ Since the system will operate online, it supports all web browsers. For storing 
 
 ## 3.2.Functional Requirements 
 ### 3.2.1.Profile Management Use Case 
+* Users are limited to one account.
 * Users have the ability to log in and out of the system.
 * When users log in to the system, a confirmation code is received via message and e-mail.
 * The last login information, the user ID assigned to the user, and the user's current assets are presented when the system is accessed.
