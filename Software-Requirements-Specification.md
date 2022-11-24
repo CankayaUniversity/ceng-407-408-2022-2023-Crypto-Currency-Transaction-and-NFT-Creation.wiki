@@ -85,12 +85,18 @@ Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any 
 # 3. REQUIREMENTS SPECIFICATION
 *** 
 ## 3.1 External Interface Requirements
+### 3.1.1 User interfaces
 
 The user interface will be any web browser for the crypto wallet.
-### 3.1.1 User interfaces
-### 3.1.2 Hardware interfaces 
-### 3.1.3 Software interfaces 
-## 3.2 Communications interfaces 
+### 3.1.2 Hardware interfaces
+
+This project does not require any hardware requirements. 
+### 3.1.3 Software interfaces
+
+This project does not require any external software requirements. 
+## 3.2 Communications interfaces
+
+This project does not require any external communications requirements. 
 ## 3.3 Functional Requirements 
 ### 3.3.1 Profile Management Use Case 
 ### 3.3.2 Options Menu Use Case for Setting 
