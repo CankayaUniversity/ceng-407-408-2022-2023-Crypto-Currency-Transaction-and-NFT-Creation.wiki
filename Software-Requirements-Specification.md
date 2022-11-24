@@ -101,11 +101,13 @@ Since the system will operate online, it supports all web browsers. For storing 
 ## 3.2.Communications interfaces
 
 * This project does not require any external communications requirements. 
-* When users log in to the system, a confirmation code is received via message and e-mail.
+
 
 ## 3.3.Functional Requirements 
 ### 3.3.1.Profile Management Use Case 
-Users have the ability to log in and out of the system.
+* Users have the ability to log in and out of the system.
+* When users log in to the system, a confirmation code is received via message and e-mail.
+* The last login information, the user ID assigned to the user, and the user's current assets are presented when the system is accessed.
 ### 3.3.2.Options Menu Use Case for Setting 
 ## 3.4.Performance Requirement 
 ## 3.5.Software System attributes 
