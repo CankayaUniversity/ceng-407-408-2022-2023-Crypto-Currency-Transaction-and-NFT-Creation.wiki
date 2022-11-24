@@ -71,7 +71,8 @@ We have intended to develop the project using agile methodology, which is an ite
 * Developers must collaborate throughout the project, and face-to-face communication is the most effective way to transfer knowledge.
 * The best product is generally produced by a group with enhanced organizational and communication skills.
 ## 2.2.User Characteristic
-### 2.2.1.Participants
+### 2.2.1.Users
+To use this website, users must have access to a computer(with camera), the internet, and a browser.Users must first register with a valid email address and personal phone number in order to access the website.During registration, a valid password should also be created.A message and e-mail verification code must be entered into the system during the registration process and subsequent logins.
 ### 2.2.2Admin 
 # 3. REQUIREMENTS SPECIFICATION
 *** 
