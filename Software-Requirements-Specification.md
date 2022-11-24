@@ -84,22 +84,23 @@ We have intended to develop the project using agile methodology, which is an ite
 Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any admins because they are not a website or a system.
 # 3. REQUIREMENTS SPECIFICATION
 *** 
-## External Interface Requirements 
-### User interfaces
-### Hardware interfaces 
-### Software interfaces 
-## Communications interfaces 
-## Functional Requirements 
-### Profile Management Use Case 
-### Options Menu Use Case for Setting 
-## Performance Requirement 
-## Software System attributes 
-### Portability 
-### Performance
-### Usability
-### Adaptability 
-### Scalability 
-## Safety Requirement 
+## 3.1 External Interface Requirements 
+### 3.1.1 User interfaces
+### 3.1.2 Hardware interfaces 
+### 3.1.3 Software interfaces 
+## 3.2 Communications interfaces 
+## 3.3 Functional Requirements 
+### 3.3.1 Profile Management Use Case 
+### 3.3.2 Options Menu Use Case for Setting 
+## 3.4 Performance Requirement 
+## 3.5 Software System attributes 
+### 3.5.1 Portability 
+### 3.5.2 Performance
+### 3.5.3 Usability
+### 3.5.4 Adaptability 
+### 3.5.5 Scalability 
+## 3.6 Safety Requirement 
+
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
 
