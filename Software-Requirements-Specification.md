@@ -85,6 +85,7 @@ We have intended to develop the project using agile methodology, which is an ite
 ### 2.2.2.Admin 
 
 Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any admins because they are not a website or a system.
+
 # 3. REQUIREMENTS SPECIFICATION
 *** 
 ## 3.1.External Interface Requirements
@@ -99,28 +100,31 @@ As a web application, this system can be used on PCs, mobile devices, and tablet
 
 Since the system will operate online, it supports all web browsers. For storing user data, SQL database management systems are used.You may manage data quickly using the database system SQL. Blockchain is an open source computer program that is used to ensure system security.Crypto wallet, crypto money, and NFT were all constructed using the.NET framework and Microsoft SQL Server. 
 
-## 3.2.Communications interfaces
+### 3.1.4.Communications interfaces
 
 * This project does not require any external communications requirements. 
 
 
-## 3.3.Functional Requirements 
-### 3.3.1.Profile Management Use Case 
+## 3.2.Functional Requirements 
+### 3.2.1.Profile Management Use Case 
 * Users have the ability to log in and out of the system.
 * When users log in to the system, a confirmation code is received via message and e-mail.
 * The last login information, the user ID assigned to the user, and the user's current assets are presented when the system is accessed.
-### 3.3.2.Options Menu Use Case for Setting 
-* Users can set options such as currency and time zone from the options section.
+### 3.2.2.Options Menu Use Case for Setting 
+* Users must have only one account
 * If a user wishes to change their password, confirmation via e-mail is required. The link in the e-mail is used to reset the password.
 * For account security, when users log in from different devices, an e-mail notification is sent to the account owner. The devices section of the user account contains information such as location, device, time, and date.
-## 3.4.Performance Requirement 
-## 3.5.Software System attributes 
-### 3.5.1.Portability 
-### 3.5.2.Performance
-### 3.5.3.Usability
-### 3.5.4.Adaptability 
-### 3.5.5.Scalability 
-## 3.6.Safety Requirement 
+
+
+## 3.3.Performance Requirement 
+## 3.4.Software System attributes 
+### 3.4.1.Portability 
+### 3.4.2.Performance
+### 3.4.3.Usability
+### 3.4.4.Adaptability 
+### 3.4.5.Scalability 
+
+## 3.5.Safety Requirement 
 
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
