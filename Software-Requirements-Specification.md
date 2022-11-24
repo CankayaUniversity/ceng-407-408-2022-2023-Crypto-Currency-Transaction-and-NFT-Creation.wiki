@@ -102,7 +102,7 @@ Since the system will operate online, it supports all web browsers. For storing 
 
 ### 3.1.4.Communications interfaces
 
-* This project does not require any external communications requirements. 
+Because the many components of the system are dispersed, communication between them is crucial. However, the underlying web operating systems handle the system, therefore it doesn't matter how the connection is given. As a system communication interface, cameras are used.
 
 
 ## 3.2.Functional Requirements 
