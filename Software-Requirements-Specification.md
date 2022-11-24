@@ -70,7 +70,7 @@ We have intended to develop the project using agile methodology, which is an ite
 * Changing requirements must be implemented in order for the created product to maintain its competitive advantage.
 * Developers must collaborate throughout the project, and face-to-face communication is the most effective way to transfer knowledge.
 * The best product is generally produced by a group with enhanced organizational and communication skills.
-## 2.2.User Characteristic
+## 2.2. User Characteristic
 ### 2.2.1.Users
 * Users must be over the age of 18.
 * To use this website, users must have access to a computer(with camera), the internet, and a browser.
@@ -85,30 +85,30 @@ We have intended to develop the project using agile methodology, which is an ite
 Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any admins because they are not a website or a system.
 # 3. REQUIREMENTS SPECIFICATION
 *** 
-## 3.1 External Interface Requirements
-### 3.1.1 User interfaces
+## 3.1.External Interface Requirements
+### 3.1.1.User interfaces
 
 The user interface will be any web browser for the crypto wallet.
-### 3.1.2 Hardware interfaces
+### 3.1.2.Hardware interfaces
 
 This project does not require any hardware requirements. 
-### 3.1.3 Software interfaces
+### 3.1.3.Software interfaces
 
 This project does not require any external software requirements. 
-## 3.2 Communications interfaces
+## 3.2.Communications interfaces
 
 This project does not require any external communications requirements. 
-## 3.3 Functional Requirements 
-### 3.3.1 Profile Management Use Case 
-### 3.3.2 Options Menu Use Case for Setting 
-## 3.4 Performance Requirement 
-## 3.5 Software System attributes 
-### 3.5.1 Portability 
-### 3.5.2 Performance
-### 3.5.3 Usability
-### 3.5.4 Adaptability 
-### 3.5.5 Scalability 
-## 3.6 Safety Requirement 
+## 3.3.Functional Requirements 
+### 3.3.1.Profile Management Use Case 
+### 3.3.2.Options Menu Use Case for Setting 
+## 3.4.Performance Requirement 
+## 3.5.Software System attributes 
+### 3.5.1.Portability 
+### 3.5.2.Performance
+### 3.5.3.Usability
+### 3.5.4.Adaptability 
+### 3.5.5.Scalability 
+## 3.6.Safety Requirement 
 
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
