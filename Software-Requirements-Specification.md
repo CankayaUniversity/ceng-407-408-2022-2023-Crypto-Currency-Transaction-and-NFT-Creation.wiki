@@ -99,7 +99,8 @@ This project does not require any external software requirements.
 
 ## 3.2.Communications interfaces
 
-This project does not require any external communications requirements. 
+* This project does not require any external communications requirements. 
+* When users log in to the system, a confirmation code is received via message and e-mail.
 
 ## 3.3.Functional Requirements 
 ### 3.3.1.Profile Management Use Case 
