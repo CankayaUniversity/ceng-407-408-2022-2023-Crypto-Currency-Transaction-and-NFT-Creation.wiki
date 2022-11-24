@@ -77,7 +77,7 @@ To use this website, users must have access to a computer(with camera), the inte
 Users must first register with a valid email address and personal phone number in order to access the website.During registration, a valid password should also be created.
 A message and e-mail verification code must be entered into the system during the registration process and subsequent logins.
 During the registration process, the system requests a front and back ID or driver's license photo in jpeg, png, or pdf format.Users must scan their faces from the computer camera in a bright atmosphere after uploading their login details.
-### 2.2.2Admin 
+### 2.2.2.Admin 
 # 3. REQUIREMENTS SPECIFICATION
 *** 
 ## External Interface Requirements 
