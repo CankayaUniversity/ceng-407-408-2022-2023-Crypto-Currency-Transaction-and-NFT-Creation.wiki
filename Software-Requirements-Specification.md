@@ -91,14 +91,16 @@ Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any 
 The user interface of the system (Crypto-Currency-Transaction and NFT Creation) is simple and easy to understand. The user interface will be any web browser for the crypto wallet. Our program is intended for older users. Additionally, our website is compatible with tablets and mobile phones running Android and iOS.For access to the system, a registration process will be required. Users must be at least 18 years old to sign up. Users also need to have access to the internet, a computer with a camera, a working phone number, and an active email address.Users can sign up for the system by establishing a strong password using information such as their name, last name, gender, phone number, and email address. Users must enter their IBAN addresses into the system after logging in, assuming they are correct and in their own names.According on user preference, a security code is delivered to users' email addresses or phones each time they enter into the system. Users can use the security code in addition to their passwords to access the system.
 
 ### 3.1.2.Hardware interfaces
+As a web application, this system can be used on PCs, mobile devices, and tablets. Our technology offers support for online video and audio. The hardware support for these is present on the system.
 
-This project does not require any hardware requirements. 
 ### 3.1.3.Software interfaces
 
 This project does not require any external software requirements. 
+
 ## 3.2.Communications interfaces
 
 This project does not require any external communications requirements. 
+
 ## 3.3.Functional Requirements 
 ### 3.3.1.Profile Management Use Case 
 Users have the ability to log in and out of the system.
