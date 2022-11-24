@@ -101,6 +101,7 @@ This project does not require any external software requirements.
 This project does not require any external communications requirements. 
 ## 3.3.Functional Requirements 
 ### 3.3.1.Profile Management Use Case 
+Users have the ability to log in and out of the system.
 ### 3.3.2.Options Menu Use Case for Setting 
 ## 3.4.Performance Requirement 
 ## 3.5.Software System attributes 
