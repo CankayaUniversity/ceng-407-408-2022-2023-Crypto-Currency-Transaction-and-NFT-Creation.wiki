@@ -202,61 +202,61 @@ By creating NFT, you can produce your own works of art and can easily buy and se
 
 # _6. REFERENCES_
 ***
-[[1]https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review,Abstract,1-24](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review)
+[1][https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review,Abstract,1-24](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review)
 
-[[2]ARGHANDABI, H. (2021). Yeni kripto para geliştirme yöntemi (M.S. thesis). ISTANBUL AYDIN UNIVERSITY.](https://akademik.yok.gov.tr/AkademikArama/view/searchResultviewListThesis.jsp)
+[2][ARGHANDABI, H. (2021). Yeni kripto para geliştirme yöntemi (M.S. thesis). ISTANBUL AYDIN UNIVERSITY.](https://akademik.yok.gov.tr/AkademikArama/view/searchResultviewListThesis.jsp)
 
-[[3]https://www.allianz.com.tr/tr_TR/seninle-guzel/nft-nedir.html](https://www.allianz.com.tr/tr_TR/seninle-guzel/nft-nedir.html)
+[3][https://www.allianz.com.tr/tr_TR/seninle-guzel/nft-nedir.html](https://www.allianz.com.tr/tr_TR/seninle-guzel/nft-nedir.html)
 
-[[4]Bitcoin: A Peer-to-Peer Electronic Cash System, Satoshi Nakamoto](https://bitcoin.org/bitcoin.pdf)
+[4][Bitcoin: A Peer-to-Peer Electronic Cash System, Satoshi Nakamoto](https://bitcoin.org/bitcoin.pdf)
 
-[[5]HISTORY OF CRYPTOCURRENCIES (HOW EVERYTHING STARTED)](https://www.analyticsinsight.net/history-of-cryptocurrencies-how-everything-started/#:~:text=The%20idea%20behind%20Cryptocurrencies,a%20truly%20decentralized%20digital%20currency.)
+[5][HISTORY OF CRYPTOCURRENCIES (HOW EVERYTHING STARTED)](https://www.analyticsinsight.net/history-of-cryptocurrencies-how-everything-started/#:~:text=The%20idea%20behind%20Cryptocurrencies,a%20truly%20decentralized%20digital%20currency.)
 
-[[6]Ethereum - Wikipedia](https://tr.wikipedia.org/wiki/Ethereum#:~:text=Ethereum%2C%2030%20Temmuz%202015'te,taraf%C4%B1ndan%20%C3%BCretilen%20kripto%20para%20birimidir.)
+[6][Ethereum - Wikipedia](https://tr.wikipedia.org/wiki/Ethereum#:~:text=Ethereum%2C%2030%20Temmuz%202015'te,taraf%C4%B1ndan%20%C3%BCretilen%20kripto%20para%20birimidir.)
 
-[[7]Crypto Tokens - Wikipedia](https://tr.wikipedia.org/wiki/Kripto_para#:~:text=2009'da%20Satoshi%20Nakamoto%20taraf%C4%B1ndan,yani%20madeni%20para'n%C4%B1n%20birle%C5%9Fimidir.)
+[7][Crypto Tokens - Wikipedia](https://tr.wikipedia.org/wiki/Kripto_para#:~:text=2009'da%20Satoshi%20Nakamoto%20taraf%C4%B1ndan,yani%20madeni%20para'n%C4%B1n%20birle%C5%9Fimidir.)
 
-[[8]Fundamentals of creating a new cryptocurrency using blockchain technology,45](https://akademik.yok.gov.tr/AkademikArama/view/searchResultviewListThesis.jsp)
+[8][Fundamentals of creating a new cryptocurrency using blockchain technology,45](https://akademik.yok.gov.tr/AkademikArama/view/searchResultviewListThesis.jsp)
 
-[[9]What makes crypto so important and should I care](https://calbizjournal.com/why-is-crypto-so-important-and-should-i-care/#:~:text=Cryptocurrencies%20are%20important%20because%20they,era%20of%20transparency%20and%20security.)
+[9][What makes crypto so important and should I care](https://calbizjournal.com/why-is-crypto-so-important-and-should-i-care/#:~:text=Cryptocurrencies%20are%20important%20because%20they,era%20of%20transparency%20and%20security.)
 
-[[10]ceng-407-408-2018-2019-Mobile-Assistant-for-Cryptocurrency-Markets/Literature-Review](https://github.com/CankayaUniversity/ceng-407-408-2018-2019-Mobile-Assistant-for-Cryptocurrency-Markets/wiki/Literature-Review)
+[10][ceng-407-408-2018-2019-Mobile-Assistant-for-Cryptocurrency-Markets/Literature-Review](https://github.com/CankayaUniversity/ceng-407-408-2018-2019-Mobile-Assistant-for-Cryptocurrency-Markets/wiki/Literature-Review)
 
-[[11]https://tr.wikipedia.org/wiki/Tether_(kripto_para_birimi)](https://tr.wikipedia.org/wiki/Tether_(kripto_para_birimi))
+[11][https://tr.wikipedia.org/wiki/Tether_(kripto_para_birimi)](https://tr.wikipedia.org/wiki/Tether_(kripto_para_birimi))
 
-[[12]https://www.fool.com/investing/stock-market/market-sectors/financials/cryptocurrency-stocks/types-of-cryptocurrencies/](https://www.fool.com/investing/stock-market/market-sectors/financials/cryptocurrency-stocks/types-of-cryptocurrencies/)
+[12][https://www.fool.com/investing/stock-market/market-sectors/financials/cryptocurrency-stocks/types-of-cryptocurrencies/](https://www.fool.com/investing/stock-market/market-sectors/financials/cryptocurrency-stocks/types-of-cryptocurrencies/)
 
-[[13]https://www.artopol.com/sayfa/nedir-bu-nft](https://www.artopol.com/sayfa/nedir-bu-nft)
+[13][https://www.artopol.com/sayfa/nedir-bu-nft](https://www.artopol.com/sayfa/nedir-bu-nft)
 
-[[14]https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir](https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir)
+[14][https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir](https://www.ledger.com/tr/academy/nfts/nftlerin-guvenligi-nasil-saglanir)
 
-[[15]https://en.wikipedia.org/wiki/Non-fungible_token](https://en.wikipedia.org/wiki/Non-fungible_token)
+[15][https://en.wikipedia.org/wiki/Non-fungible_token](https://en.wikipedia.org/wiki/Non-fungible_token)
 
-[[16]https://academy.binance.com/en/articles/who-is-nft-artist-beeple-and-why-is-he-famous/](https://academy.binance.com/en/articles/who-is-nft-artist-beeple-and-why-is-he-famous/)
+[16][https://academy.binance.com/en/articles/who-is-nft-artist-beeple-and-why-is-he-famous/](https://academy.binance.com/en/articles/who-is-nft-artist-beeple-and-why-is-he-famous/)
 
-[[17]https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft](https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft)
+[17][https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft](https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft)
 
-https://cointelegraph.com/blockchain-for-beginners/a-step-by-step-beginners-guide-to-creating-your-first-cryptocurrency-token/amp
+[18]https://cointelegraph.com/blockchain-for-beginners/a-step-by-step-beginners-guide-to-creating-your-first-cryptocurrency-token/amp
 
-https://www.nerdwallet.com/article/investing/cryptocurrency
+[19]https://www.nerdwallet.com/article/investing/cryptocurrency
 
-https://www.simplilearn.com/tutorials/blockchain-tutorial/blockchain-technology#what_is_blockchain_technology
+[20]https://www.simplilearn.com/tutorials/blockchain-tutorial/blockchain-technology#what_is_blockchain_technology
 
-https://ethereum.org/en/nft/
+[21]https://ethereum.org/en/nft/
 
-https://www.kaspersky.com/resource-center/definitions/what-is-cryptocurrency
+[22]https://www.kaspersky.com/resource-center/definitions/what-is-cryptocurrency
 
-https://www.datadriveninvestor.com/2019/09/10/will-cryptos-replace-fiat-currencies-in-the-long-run/
+[23]https://www.datadriveninvestor.com/2019/09/10/will-cryptos-replace-fiat-currencies-in-the-long-run/
 
-https://tr.wikipedia.org/wiki/Kripto_para_c%C3%BCzdan%C4%B1
+[24]https://tr.wikipedia.org/wiki/Kripto_para_c%C3%BCzdan%C4%B1
 
-https://opensea.io/learn/what-is-crypto-wallet
+[25]https://opensea.io/learn/what-is-crypto-wallet
 
-https://shiftdelete.net/kripto-parada-sicak-ve-soguk-cuzdan-nedir
+[26]https://shiftdelete.net/kripto-parada-sicak-ve-soguk-cuzdan-nedir
 
-https://opensea.io/learn/what-is-crypto-wallet
+[27]https://opensea.io/learn/what-is-crypto-wallet
 
-https://www.coindesk.com/learn/custodial-wallets-vs-non-custodial-crypto-wallets/
+[28]https://www.coindesk.com/learn/custodial-wallets-vs-non-custodial-crypto-wallets/
 
 
 
