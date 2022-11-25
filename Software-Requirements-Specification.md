@@ -78,27 +78,27 @@ We have intended to develop the project using agile methodology, which is an ite
 * Users must first register with a valid email address and personal phone number in order to access the website. 
 * During registration, a valid password should also be created.
 * A message and e-mail verification code must be entered into the system during the registration process and subsequent logins.
-* During the registration process, the system requests a front and back ID or driver's license photo in jpeg, png, or pdf format.
+* During the registration process, the system requests a front and back ID or driver's license photo in jpeg, png or pdf format.
 * Users must scan their faces from the computer camera in a bright atmosphere after uploading their login details.
 * Users must have a bank account in their own name, and the iban provided by the system can only transact with the iban of the user's bank account on their behalf.
-* Users must know English
+* Users must know English.
 ### 2.2.2.Admin 
 
-Crypto wallets cannot have admins and crypto-currencies and NFTs cannot own any admins because they are not a website or a system.
+Crypto wallets cannot have admins and crypto-currencies and NFT's cannot own any admins because they are not a website or a system.
 
 # 3. REQUIREMENTS SPECIFICATION
 *** 
 ## 3.1.External Interface Requirements
 
 ### 3.1.1.User interfaces
-The user interface of the system (Crypto-Currency-Transaction and NFT Creation) is simple and easy to understand. The user interface will be any web browser for the crypto wallet. Our program is intended for older users. Additionally, our website is compatible with tablets and mobile phones running Android and iOS.For access to the system, a registration process will be required. Users must be at least 18 years old to sign up. Users also need to have access to the internet, a computer with a camera, a working phone number, and an active email address.Users can sign up for the system by establishing a strong password using information such as their name, last name, gender, phone number, and email address. Users must enter their IBAN addresses into the system after logging in, assuming they are correct and in their own names.According on user preference, a security code is delivered to users' email addresses or phones each time they enter into the system. Users can use the security code in addition to their passwords to access the system.
+The user interface of the system (Crypto-Currency-Transaction and NFT Creation) is simple and easy to understand. The user interface will be any web browser for the crypto wallet. Additionally, our website is compatible with tablets and mobile phones running Android and iOS.For access to the system, a registration process will be required. Users must be at least 18 years old to sign up. Users also need to have access to the internet, a computer with a camera, a valid personal phone number, and an active e-mail address.Users can sign up for the system by establishing a strong password using information such as their names, last names, genders, phone numbers, and e-mail addresses. Users must enter their IBAN addresses into the system after logging in, assuming they are correct and in their own names.According on user preference, a security code is delivered to users' e-mail addresses or phones each time they enter into the system. Users can use the security code in addition to their passwords to access the system.
 
 ### 3.1.2.Hardware interfaces
-As a web system, this system can be used on computer's, mobile devices, and tablets. Our technology offers support for online video and audio. The hardware support for these is present on the system.
+As a web system, this system can be used on computer's, mobile devices, and tablets. Our technology offers support for online video and audio. The hardware supports for these is present on the system.
 
 ### 3.1.3.Software interfaces
 
-Since the system will operate online, it supports all web browsers. For storing user data, SQL database management systems are used.You may manage data quickly using the database system SQL. Blockchain is an open source computer program that is used to ensure system security.Crypto wallet, crypto money, and NFT were all constructed using the.NET framework and Microsoft SQL Server. 
+Since the system will operate online, it supports all web browsers. For storing user data, SQL database management systems are used.SQL, a database management technology, allows for rapid data management. Blockchain is an open source computer program that is used to ensure system security.Crypto wallet, crypto money, and NFT were all constructed using the.NET framework and Microsoft SQL Server. 
 
 ### 3.1.4.Communications interfaces
 
