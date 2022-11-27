@@ -120,6 +120,7 @@ Because the many components of the system are dispersed, communication between t
 * Users are given the right to delete their account.
 
 ### 3.2.3.Transaction Use Case Settings
+![Use case diagram for Transaction for Setting](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/3.2.3.jpg)
 * User can receive and send currencies(50 million $ per a day) from/to other crypto wallets.
 * To send currencies to another wallet, user must own the public key of the other wallet.
 * User can choose the transaction amount(max limit is 50 million $).
