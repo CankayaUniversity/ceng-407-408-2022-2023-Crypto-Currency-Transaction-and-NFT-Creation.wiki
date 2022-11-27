@@ -119,10 +119,10 @@ Because the many components of the system are dispersed, communication between t
 * For account security, when users log in from different devices, an e-mail notification is sent to the account owner. The devices section of the user account contains information such as location, device, time, and date.
 * Users are given the right to delete their account.
 
-### 3.2.3.Transaction Use Case settings
-* User can receive and send currencies from/to other crypto wallets.
+### 3.2.3.Transaction Use Case Settings
+* User can receive and send currencies(50 million $ per a day) from/to other crypto wallets.
 * To send currencies to another wallet, user must own the public key of the other wallet.
-* User can choose the transaction amount.
+* User can choose the transaction amount(max limit is 50 million $).
 * User can view transaction information one more time before accepting it if they want to.
 
 ## 3.3.Performance Requirement 
@@ -134,7 +134,7 @@ Because the many components of the system are dispersed, communication between t
 * When user wants to accesses his/her private key(s), the system must inform user about how to protect their private key(s) and why private key is important.
 * The system must show the user only the crypto wallet that they chose, if they have more than one wallets in their account, these wallets should not be visible unless they want to view them.
 * If our user purchases more than one crypto-currency from the same blockchain, the system must also show their balance from their wallets specified to the blockchain at hand.
-* User can withdraw a limited amount of currency. 
+* User can withdraw a limited amount(50 million $ per a day) of currency. 
 ### 3.4.3.Usability
 * System sends user verification code before any purchases of crypto-currencies.
 * System lets user to choose their notification method(s) for different notifications before creating an account or from options menu.
