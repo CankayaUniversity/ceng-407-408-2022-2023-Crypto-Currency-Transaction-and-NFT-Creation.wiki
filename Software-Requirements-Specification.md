@@ -142,7 +142,7 @@ Because the many components of the system are dispersed, communication between t
 ### 3.4.5.Scalability 
 
 ## 3.5.Safety Requirement 
-The system must protect user data, and keys, both public and private.
+The system must protect user data, and keys, both public and private (blockchain).
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
 
