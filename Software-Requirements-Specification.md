@@ -123,7 +123,7 @@ Because the many components of the system are dispersed, communication between t
 ## 3.4.Software System attributes 
 ### 3.4.1.Portability
 * Our crypto-currency and NFTs will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so these doesn't require any outside portability requirements.
-* Our Crypto wallet, on the other hand, will be accessible from Internet explorers such as 
+* Our Crypto wallet, on the other hand, will be accessible from Internet explorers such as Google, Safari, Firefox, etc.
 ### 3.4.2.Performance
 ### 3.4.3.Usability
 ### 3.4.4.Adaptability 
