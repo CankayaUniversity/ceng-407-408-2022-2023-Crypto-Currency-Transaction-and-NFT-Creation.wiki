@@ -145,7 +145,7 @@ Because the many components of the system are dispersed, communication between t
 The system must protect user data, and keys, both public and private (blockchain).
 ## 3.6 Data Flow Diagrams
 ### 3.6.1 Context Diagram
-
+![Context Diagram for the Crypto wallet](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/contextu%20diagramchan.png)
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
 
