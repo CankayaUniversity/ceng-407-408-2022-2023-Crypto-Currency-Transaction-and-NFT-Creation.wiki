@@ -143,6 +143,9 @@ Because the many components of the system are dispersed, communication between t
 
 ## 3.5.Safety Requirement 
 The system must protect user data, and keys, both public and private (blockchain).
+## 3.6 Data Flow Diagrams
+### 3.6.1 Context Diagram
+
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
 
