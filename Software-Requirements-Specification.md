@@ -125,7 +125,13 @@ Because the many components of the system are dispersed, communication between t
 * Our crypto-currency and NFTs will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so these doesn't require any outside portability requirements.
 * Our Crypto wallet, on the other hand, will be accessible from Internet explorers such as Google, Safari, Firefox, etc.
 ### 3.4.2.Performance
+* When user wants to accesses his/her private key(s), the system must inform user about how to protect their private key(s) and why private key is important.
+* The system must show the user only the crypto wallet that they chose, if they have more than one wallets in their account, these wallets should not be visible unless they want to view them.
+* If our user purchases more than one crypto-currency from the same blockchain, the system must also show their balance from their wallets specified to the blockchain at hand.
+* User can withdraw a limited amount of currency. 
 ### 3.4.3.Usability
+* System sends user verification code before any purchases of crypto-currencies.
+* System lets user to choose their notification method(s) for different notifications before creating an account or from options menu.
 ### 3.4.4.Adaptability 
 ### 3.4.5.Scalability 
 
