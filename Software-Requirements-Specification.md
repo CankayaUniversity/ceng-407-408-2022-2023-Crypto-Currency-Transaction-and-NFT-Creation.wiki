@@ -113,6 +113,7 @@ Because the many components of the system are dispersed, communication between t
 * When users log in to the system, a confirmation code is received via message and e-mail.
 * The last login information, the user ID assigned to the user, and the user's current assets are presented when the system is accessed.
 ### 3.2.2.Options Menu Use Case for Setting 
+![Use case diagram for Options Menu for Setting](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/Usecase%203.2.2.jpg)
 * Users can set options such as currency and time zone from the options section.
 * If a user wishes to change their password, confirmation via e-mail is required. The link in the e-mail is used to reset the password.
 * For account security, when users log in from different devices, an e-mail notification is sent to the account owner. The devices section of the user account contains information such as location, device, time, and date.
