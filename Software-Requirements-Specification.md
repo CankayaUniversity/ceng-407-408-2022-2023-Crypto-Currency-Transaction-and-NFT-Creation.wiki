@@ -122,8 +122,8 @@ Because the many components of the system are dispersed, communication between t
 ## 3.3.Performance Requirement 
 ## 3.4.Software System attributes 
 ### 3.4.1.Portability
-* Our crypto-currency and NFTs will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so these doesn't require any outside portability requirements.
-* Our Crypto wallet, on the other hand, will be accessible from Internet explorers such as Google, Safari, Firefox, etc.
+* Our crypto-currency and NFTs will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so no external portability requirements are required.
+* Our Crypto wallet, on the other hand, will be accessible through Internet browsers such as Google Chrome, Safari, and Firefox.
 ### 3.4.2.Performance
 * When user wants to accesses his/her private key(s), the system must inform user about how to protect their private key(s) and why private key is important.
 * The system must show the user only the crypto wallet that they chose, if they have more than one wallets in their account, these wallets should not be visible unless they want to view them.
