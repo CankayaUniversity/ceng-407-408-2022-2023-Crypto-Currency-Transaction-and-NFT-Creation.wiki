@@ -121,7 +121,9 @@ Because the many components of the system are dispersed, communication between t
 
 ## 3.3.Performance Requirement 
 ## 3.4.Software System attributes 
-### 3.4.1.Portability 
+### 3.4.1.Portability
+* Our crypto-currency will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so it is accessible from anywhere.
+* 
 ### 3.4.2.Performance
 ### 3.4.3.Usability
 ### 3.4.4.Adaptability 
