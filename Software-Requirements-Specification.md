@@ -119,12 +119,14 @@ Because the many components of the system are dispersed, communication between t
 * For account security, when users log in from different devices, an e-mail notification is sent to the account owner. The devices section of the user account contains information such as location, device, time, and date.
 * Users are given the right to delete their account.
 
-### 3.2.3.Transaction Use Case Settings
+### 3.2.3. Sending Transaction Use Case Settings
 ![Use case diagram for Transaction for Setting](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/3.2.3.jpg)
 * User can receive and send currencies(50 million $ per a day) from/to other crypto wallets.
 * To send currencies to another wallet, user must own the public key of the other wallet.
 * User can choose the transaction amount(max limit is 50 million $).
 * User can view transaction information one more time before accepting it if they want to.
+
+### 3.2.4. Buying Transaction Use Case Settings
 
 ## 3.3.Performance Requirement 
 ## 3.4.Software System attributes 
