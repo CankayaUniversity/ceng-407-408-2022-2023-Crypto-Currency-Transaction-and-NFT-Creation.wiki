@@ -13,7 +13,9 @@
 #### 3.3.1.1. REGISTER ACTIVITY DIAGRAM
 #### 3.3.1.2. LOG IN & LOG OUT ACTIVITY DIAGRAMS
 #### 3.3.1.3. TRANSACTION ACTIVITY DIAGRAM
-
+##### 3.3.1.3.1 BUYING ACTIVITY DIAGRAM![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_buy_activity.png)
+##### 3.3.1.3.2 SENDING ACTIVITY DIAGRAM
+![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_send_activity.png)
 ### 3.3.2 SEQUENCE DIAGRAMS
 #### 3.3.2.1. REGISTER SEQUENCE DIAGRAM
 #### 3.3.2.2. LOG IN & LOG OUT SEQUENCE DIAGRAMS
