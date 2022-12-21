@@ -11,6 +11,7 @@
 ## 3.3 SYSTEM MODELLING
 ### 3.3.1 ACTIVITY DIAGRAMS
 #### 3.3.1.1. REGISTER ACTIVITY DIAGRAM
+![Register Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/register_activity_diagram.png)
 #### 3.3.1.2. LOG IN & LOG OUT ACTIVITY DIAGRAMS
 #### 3.3.1.3. TRANSACTION ACTIVITY DIAGRAM
 ##### 3.3.1.3.1 BUYING ACTIVITY DIAGRAM
