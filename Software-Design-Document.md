@@ -18,6 +18,7 @@ The goal of this paper is to go over the features and criteria of the "Crypto- c
 ##### 3.3.1.2.1 LOG IN ACTIVITY DIAGRAM
 ![LOG IN ACTIVITY DIAGRAM](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/login_activitiy_diagram.jpg)
 ##### 3.3.1.2.1 LOG OUT ACTIVITY DIAGRAM
+![LOG OUT ACTIVITY DIAGRAM](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/3.3.1.2.1.jpg)
 #### 3.3.1.3. TRANSACTION ACTIVITY DIAGRAM
 ##### 3.3.1.3.1 BUYING ACTIVITY DIAGRAM
 ![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_buy_activity.png)
