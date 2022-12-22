@@ -28,5 +28,3 @@ We believe that this project will teach us about the fundamentals of how blockch
 ***
 * [Project Work Plan Direct Link](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit#gid=352128082)
 * [Project Web Page Direct Link](https://tankarabudak.wixsite.com/finalproject)
-* [Project Management](https://trello.com/invite/b/CKF4GWj3/ATTI61082be6026f9fad1304193e300fd09c42267BA0/1-on-1-meeting-agenda)
-* [Meeting Agenda](https://trello.com/invite/b/CYGyHGmS/ATTIfb1f19c0e138373b0625d9fe02b86cfb38F674F0/project-management)
