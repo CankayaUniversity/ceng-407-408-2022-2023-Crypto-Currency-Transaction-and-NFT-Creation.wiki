@@ -4,6 +4,53 @@
 The goal of this paper is to go over the features and criteria of the "Crypto- currency, Transaction, and NFT creation" project in great detail. It will also include a sample UI to give you an idea of how the final product will look. In addition, the steps that will be taken during implementation will be thoroughly discussed. As a result, the reader of this SDD report will have a working knowledge of the project.
 ## 1.2. Scope of the project
 ## 1.3. Glossary
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>TERM</th>
+    <th>DEFINITION</th>
+  </tr>
+  <tr>
+    <td>Blockchain</td>
+    <td>Blockchain is a method of recording information that makes it impossible or difficult for the system to be changed, hacked, or manipulated.</td>
+   
+  </tr>
+   <tr>
+    <td>Web 3.0</td>
+    <td>The third generation of the internet focused on decentralization and semantic learning.</td>
+    
+  </tr>
+  <tr>
+    <td>Cyrpto-Currency</td>
+    <td>A Cryptocurrency is just like a normal currency(a unit of storage and account and a means of exсhаnge) but in a digital platform and accepted universally.</td>
+   
+  </tr>
+  <tr>
+    <td>Cyrpto Wallet</td>
+    <td>A cryptocurrency wallet is an account with software, hardware, and the owner's private key that may be used to purchase, sell, and (in most cases) sign transactions for the NFTs that were introduced to the world with the first cryptocurrency, Bitcoin.</td>
+   
+  </tr>
+  <tr>
+    <td>Hot Wallet</td>
+    <td>Hot wallets are cryptocurrency wallets that are connected to the internet.</td>
+   
+  </tr>
+  <tr>
+    <td>Non-Fungible Tokens (NFT's)</td>
+    <td>NFTs are digital assets and a unit of data stored on the blockchain that are not interchangeable because they are unique.</td>
+    
+  </tr>
+ 
+</table>
+
+</body>
+</html>
 # 2. SYSTEM OVERVIEW
 ***
 
