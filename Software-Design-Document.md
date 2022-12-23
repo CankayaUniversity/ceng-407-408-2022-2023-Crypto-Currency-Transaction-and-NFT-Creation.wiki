@@ -2,7 +2,8 @@
 ***
 ## 1.1. PURPOSE OF THIS DOCUMENT
 The goal of this paper is to go over the features and criteria of the "Crypto- currency, Transaction, and NFT creation" project in great detail. It will also include a sample UI to give you an idea of how the final product will look. In addition, the steps that will be taken during implementation will be thoroughly discussed. As a result, the reader of this SDD report will have a working knowledge of the project.
-## 1.2. GLOSSARY
+## 1.2. SCOPE
+## 1.3. GLOSSARY
 # 2. SYSTEM OVERVIEW
 ***
 
