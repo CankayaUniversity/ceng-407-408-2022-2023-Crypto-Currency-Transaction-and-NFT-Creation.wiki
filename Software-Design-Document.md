@@ -55,10 +55,19 @@ The purpose of this document is to provide comprehensive information on the key 
 
 # 2. SYSTEM OVERVIEW
 ***
-
 # 3. SYSTEM DESIGN
 ***
 ## 3.1. ARCHITECTURAL DESIGN
+### **Web Server:** 
+The web layer allows users to interact with the web wallet. We will use RazorPages provided by Visual Studio to design the Web layer.
+
+### **Application Server:** 
+Our application server is our second application layer. It will control our Web Server, connect to the Ethereum Blockchain to handle transactions and it will communicate with our Data Server. We will use Visual Studio's ASP.NET services to develop our Application Server.
+
+### **Data Server:** 
+Our third layer, the database layer stores data and sends these data to the application server when needed. We aim to use Mongo DB as a Database server.
+
+![Architectual Design](https://github.com/R3TR05PH3R3/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/arch_design.png)
 ## 3.2. DECOMPOSITION DESCRIPTION
 ## 3.3 SYSTEM MODELLING
 ### 3.3.1 ACTIVITY DIAGRAMS
