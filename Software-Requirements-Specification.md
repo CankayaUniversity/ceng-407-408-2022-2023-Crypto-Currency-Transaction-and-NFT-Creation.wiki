@@ -125,7 +125,7 @@ Because the many components of the system are dispersed, communication between t
 * To send currencies to another wallet, user must own the public key of the other wallet.
 * User can choose the transaction amount(max limit is 50 million $).
 * User can view transaction information one more time before accepting it if they want to.
-* External wallets can be either external wallets, or Testnet Faucets.
+* External wallets can be either external crypto-currency wallets, external online money wallets or Testnet Faucets.
 
 ## 3.3.Performance Requirement 
 ## 3.4.Software System attributes 
