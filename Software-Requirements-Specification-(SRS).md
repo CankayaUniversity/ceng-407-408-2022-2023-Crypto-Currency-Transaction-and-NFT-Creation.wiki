@@ -57,7 +57,7 @@ NFTs are tokens that we can use to represent ownership of unique items. NFT stan
 </body>
 </html>
 
-## 1.4.Overview of the Document
+
 
 # 2. OVERALL DESCRIPTION
 ***
