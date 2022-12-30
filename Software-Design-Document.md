@@ -90,6 +90,7 @@ Our third layer, the database layer stores data and sends these data to the appl
 ##### 3.2.2.1 LOG IN SEQUENCE DIAGRAM
 ![Log in sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/login%20sequence.jpg)
 ##### 3.2.2.1 LOG OUT SEQUENCE DIAGRAM
+![Log out sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/logout%20sequence.jpg)
 #### 3.3.2.3. TRANSACTION SEQUENCE DIAGRAM
 
 # 4. USER INTERFACE DESIGN
