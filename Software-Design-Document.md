@@ -96,5 +96,4 @@ Our third layer, the database layer stores data and sends these data to the appl
 ![Send Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/send_seq.jpeg)
 ##### 3.3.2.3.2. BUY SEQUENCE DIAGRAM
 ![Buy Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/buy_seq.jpeg)
-# 4. USER INTERFACE DESIGN
-***
+
