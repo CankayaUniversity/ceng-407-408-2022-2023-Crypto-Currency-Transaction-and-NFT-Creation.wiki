@@ -1,7 +1,7 @@
 # 1. INTRODUCTION
 ***
 ## 1.1. Purpose of this document
-The goal of this page is to go over the features and criteria of the "Crypto- currency, Transaction, and NFT creation" project in great detail. It will also include a sample UI to give you an idea of how the final product will look. In addition, the steps that will be taken during implementation will be thoroughly discussed. As a result, the reader of this SDD report will have a working knowledge of the project.
+The goal of this documentation is to go over the features and criteria of the "Crypto- currency, Transaction, and NFT creation" project in great detail. It will also include a sample UI to give you an idea of how the final product will look. In addition, the steps that will be taken during implementation will be thoroughly discussed. As a result, the reader of this SDD report will have a working knowledge of the project.
 ## 1.2. Scope of the project
 The purpose of this document is to provide comprehensive information on the key components of cryptocurrency and wallet creation. This document contains the principles and features of cryptocurrency creation, wallet creation, and NFT design, as well as implementation functions and meanings. The definitions declared in the SRS document will be followed in this document.
 ## 1.3. Glossary
