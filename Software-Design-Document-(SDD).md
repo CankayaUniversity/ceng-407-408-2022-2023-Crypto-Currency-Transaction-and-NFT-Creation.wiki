@@ -68,32 +68,31 @@ Our application server is our second application layer. It will control our Web 
 Our third layer, the database layer stores data and sends these data to the application server when needed. We aim to use Mongo DB as a Database server.
 
 ![Architectual Design](https://github.com/R3TR05PH3R3/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/arch_design.png)
-## 3.2. DECOMPOSITION DESCRIPTION
-## 3.3 SYSTEM MODELLING
-### 3.3.1 ACTIVITY DIAGRAMS
-#### 3.3.1.1. REGISTER ACTIVITY DIAGRAM
+## 3.2 SYSTEM MODELLING
+### 3.2.1 ACTIVITY DIAGRAMS
+#### 3.2.1.1. REGISTER ACTIVITY DIAGRAM
 ![Register Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/register_activity_diagram.png)
-#### 3.3.1.2. LOG IN & LOG OUT ACTIVITY DIAGRAMS
-##### 3.3.1.2.1 LOG IN ACTIVITY DIAGRAM
+#### 3.2.1.2. LOG IN & LOG OUT ACTIVITY DIAGRAMS
+##### 3.2.1.2.1 LOG IN ACTIVITY DIAGRAM
 ![LOG IN ACTIVITY DIAGRAM](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/login_activitiy_diagram.jpg)
-##### 3.3.1.2.1 LOG OUT ACTIVITY DIAGRAM
+##### 3.2.1.2.1 LOG OUT ACTIVITY DIAGRAM
 ![LOG OUT ACTIVITY DIAGRAM](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/log%20out_activitiy_diagram.jpg)
-#### 3.3.1.3. TRANSACTION ACTIVITY DIAGRAM
-##### 3.3.1.3.1 BUYING ACTIVITY DIAGRAM
+#### 3.2.1.3. TRANSACTION ACTIVITY DIAGRAM
+##### 3.2.1.3.1 BUYING ACTIVITY DIAGRAM
 ![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_buy_activity.png)
-##### 3.3.1.3.2 SENDING ACTIVITY DIAGRAM
+##### 3.2.1.3.2 SENDING ACTIVITY DIAGRAM
 ![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_buy_activity.png)
-### 3.3.2 SEQUENCE DIAGRAMS
-#### 3.3.2.1. REGISTER SEQUENCE DIAGRAM
+### 3.2.2 SEQUENCE DIAGRAMS
+#### 3.2.2.1. REGISTER SEQUENCE DIAGRAM
 ![Register sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/register%20sequence.png)
-#### 3.3.2.2. LOG IN & LOG OUT SEQUENCE DIAGRAMS
-##### 3.2.2.1 LOG IN SEQUENCE DIAGRAM
+#### 3.2.2.2. LOG IN & LOG OUT SEQUENCE DIAGRAMS
+##### 3.2.2.2.1 LOG IN SEQUENCE DIAGRAM
 ![Log in sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/login%20sequence.jpg)
-##### 3.2.2.1 LOG OUT SEQUENCE DIAGRAM
+##### 3.2.2.2.2 LOG OUT SEQUENCE DIAGRAM
 ![Log out sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/logout%20sequence.jpg)
-#### 3.3.2.3. TRANSACTION SEQUENCE DIAGRAM
-##### 3.3.2.3.1. SEND SEQUENCE DIAGRAM
+#### 3.2.2.3. TRANSACTION SEQUENCE DIAGRAM
+##### 3.2.2.3.1. SEND SEQUENCE DIAGRAM
 ![Send Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/send_seq.jpeg)
-##### 3.3.2.3.2. BUY SEQUENCE DIAGRAM
+##### 3.2.2.3.2. BUY SEQUENCE DIAGRAM
 ![Buy Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/buy_seq.jpeg)
 
