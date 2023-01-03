@@ -100,7 +100,16 @@ Our third layer, the database layer stores data and sends these data to the appl
 ![Send Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/send_seq.jpeg)
 ##### 3.2.2.3.2. BUY SEQUENCE DIAGRAM
 ![Buy Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/buy_seq.jpeg)
-# 4. References
+# 4.User Interface (UI) DESIGN
+We designed sample User Interfaces for the key concepts of our web application. These UI pages are just to give an idea about how our web page operates within itself, as a result, these sample designs do not represent our final product.
+## 4.1. Home Page
+![Sample Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Home_page.png)
+## 4.2. Login Page
+![Sample Login Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/login_page.png)
+**Note: ** Our Register Page will also have a similar architecture compared to our login page.
+## 4.3. Wallet Page
+![Sample Wallet Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Wallet_page.png)
+# 5. References
 [1]Nethereum. (n.d.). Nethereum. Retrieved January 3, 2023, from https://nethereum.com/
 
 [2]Mongo DB Documentations. (n.d.). https://www.mongodb.com/docs/
