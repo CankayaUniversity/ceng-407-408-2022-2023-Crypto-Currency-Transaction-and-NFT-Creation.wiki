@@ -102,4 +102,5 @@ Our third layer, the database layer stores data and sends these data to the appl
 ![Buy Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/buy_seq.jpeg)
 # 4. References
 [1]Nethereum. (n.d.). Nethereum. Retrieved January 3, 2023, from https://nethereum.com/
+
 [2]Mongo DB Documentations. (n.d.). https://www.mongodb.com/docs/
