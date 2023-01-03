@@ -127,12 +127,11 @@ Because the many components of the system are dispersed, communication between t
 * User can view transaction information one more time before accepting it if they want to.
 * External wallets can be either external crypto-currency wallets, external online money wallets or Testnet Faucets.
 
-## 3.3.Performance Requirement 
-## 3.4.Software System attributes 
-### 3.4.1.Portability
+## 3.3.Software System attributes 
+### 3.3.1.Portability
 * Our crypto-currency and NFTs will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so no external portability requirements are required.
 * Our Crypto wallet, on the other hand, will be accessible through Internet browsers such as Google Chrome, Safari, and Firefox.
-### 3.4.2.Performance
+### 3.3.2.Performance
 * When user wants to accesses his/her private key(s), the system must inform user about how to protect their private key(s) and why private key is important.
 * The system must show the user only the crypto wallet that they chose, if they have more than one wallets in their account, these wallets should not be visible unless they want to view them.
 * If our user purchases more than one crypto-currency from the same blockchain, the system must also show their balance from their wallets specified to the blockchain at hand.
@@ -140,13 +139,13 @@ Because the many components of the system are dispersed, communication between t
 ### 3.4.3.Usability
 * System sends user verification code before any purchases of crypto-currencies.
 * System lets user to choose their notification method(s) for different notifications before creating an account or from options menu.
-### 3.4.4.Adaptability 
-### 3.4.5.Scalability 
+### 3.3.4.Adaptability 
+### 3.3.5.Scalability 
 
-## 3.5.Safety Requirement 
+## 3.4.Safety Requirement 
 The system must protect user data, and keys, both public and private (blockchain).
-## 3.6 Data Flow Diagrams
-### 3.6.1 Context Diagram
+## 3.5 Data Flow Diagrams
+### 3.5.1 Context Diagram
 ![Context Diagram for the Crypto wallet](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/contextu%20diagramchan.png)
 # 4. REFERENCES
 https://en.wikipedia.org/wiki/Solidity
