@@ -106,7 +106,8 @@ We designed sample User Interfaces for the key concepts of our web application. 
 ![Sample Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Home_page.png)
 ## 4.2. Login Page
 ![Sample Login Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/login_page.png)
-**Note: ** Our Register Page will also have a similar architecture compared to our login page.
+
+**Note:** Our Register Page will also have a similar architecture compared to our login page.
 ## 4.3. Wallet Page
 ![Sample Wallet Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Wallet_page.png)
 # 5. References
