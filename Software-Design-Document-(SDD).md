@@ -86,7 +86,7 @@ Our third layer, the database layer stores data and sends these data to the appl
 ##### 3.2.1.3.1 BUYING ACTIVITY DIAGRAM
 ![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_buy_activity.png)
 ##### 3.2.1.3.2 SENDING ACTIVITY DIAGRAM
-![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_buy_activity.png)
+![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_send_activity.png)
 ### 3.2.2 SEQUENCE DIAGRAMS
 #### 3.2.2.1. REGISTER SEQUENCE DIAGRAM
 ![Register sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/register%20sequence.png)
