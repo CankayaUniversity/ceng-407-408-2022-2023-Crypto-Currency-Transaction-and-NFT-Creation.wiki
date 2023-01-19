@@ -1,1 +1,1 @@
-stuff
+[Presentation link](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/407_Presentation.pptx)
