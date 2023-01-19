@@ -21,10 +21,5 @@ We believe that this project will teach us about the fundamentals of how blockch
 ***
 * [Project Work Plan ](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit#gid=352128082)
 * [Project Web Page ](https://tankarabudak.wixsite.com/finalproject)
-* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Literature-Review),
-* [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Software-Requirements-Specification-(SRS))
-* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Software-Design-Document-(SDD))
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Project-Report-(CENG-407))
-* [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Project-Presentation-(CENG-407))
 
 
