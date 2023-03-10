@@ -20,6 +20,6 @@ We believe that this project will teach us about the fundamentals of how blockch
 # Contents
 ***
 * [Project Work Plan ](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit#gid=352128082)
-* [Project Web Page ](https://tankarabudak.wixsite.com/finalproject)
+* [Project Web Page ](https://aktuyeylul99.wixsite.com/cryptocurrproject)
 
 
