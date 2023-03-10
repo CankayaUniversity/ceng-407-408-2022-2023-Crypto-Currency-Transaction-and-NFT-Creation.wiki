@@ -2,4 +2,4 @@
 ***
 This is the link to our project web page.
 
-https://tankarabudak.wixsite.com/finalproject
+https://aktuyeylul99.wixsite.com/cryptocurrproject
