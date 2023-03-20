@@ -45,7 +45,7 @@ To access the system, a user name and password are required. Then, a verificatio
 
 #### 3.1.5 Date and Time Update
 
-#### 3.2.3 Test Cases
+#### 3.1.6 Test Cases
 Here is a list of all corresponding test cases for the given features.
 
 ### 3.2 Test for Wallet Transactions 
