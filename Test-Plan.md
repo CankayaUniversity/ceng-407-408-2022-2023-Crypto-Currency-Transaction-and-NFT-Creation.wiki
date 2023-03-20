@@ -50,3 +50,6 @@ To access the system, a user name and password are required. Then, a verificatio
 #### 3.2.1 Account History
 
 #### 3.2.2 Transaction Confirmation
+
+#### 3.2.3 Test Cases
+Here is a list of all corresponding test cases for the given features.
