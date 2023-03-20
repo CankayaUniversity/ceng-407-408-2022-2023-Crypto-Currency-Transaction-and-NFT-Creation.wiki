@@ -34,8 +34,10 @@ Each of the significant aspects that will be tested is listed below along with a
 ### 3.1 Test for User Interface
 
 #### 3.1.1 Register Page
+Each user must have a username, email address, and phone number in order to register in the system. Then, it ought to generate a reliable password.
 
 #### 3.1.2 Login Page
+To access the system, a user name and password are required. Then, a verification code to be delivered to the phone or e-mail must be typed into the system.
 
 #### 3.1.3 Forgot Password
 
