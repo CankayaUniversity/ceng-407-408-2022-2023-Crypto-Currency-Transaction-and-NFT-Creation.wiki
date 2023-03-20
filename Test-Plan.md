@@ -14,7 +14,7 @@
   <tr>
     <td>1.0</td>
     <td>First Version</td>
-    <td>April 2022</td>
+    <td>April 2023</td>
   </tr>
 </table>
 </body>
