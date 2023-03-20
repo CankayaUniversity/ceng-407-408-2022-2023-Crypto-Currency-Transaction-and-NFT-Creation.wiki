@@ -26,7 +26,7 @@ The usage status of Crypto-currency wallet users specified in the SRS document w
 ### 1.3 Scope
 This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.
 
-# 2. Features to be tested
+# 2. Features to be Tested
 Each of the significant aspects that will be tested is listed below along with a brief description. A Test Design Specification will be added for each significant feature.
 
 # 3.Test Design Specifications
