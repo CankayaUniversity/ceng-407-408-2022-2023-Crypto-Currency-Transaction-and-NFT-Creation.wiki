@@ -19,7 +19,9 @@
 </table>
 </body>
 </html>
+
 ### 1.2 Overview
 The usage status of Crypto-currency wallet users specified in the SRS document will be tested.
+
 ### 1.3 Scope
 This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.
