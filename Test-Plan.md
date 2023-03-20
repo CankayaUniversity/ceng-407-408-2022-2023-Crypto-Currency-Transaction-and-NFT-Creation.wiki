@@ -46,3 +46,5 @@ To access the system, a user name and password are required. Then, a verificatio
 ### 3.2 Test for Wallet Transactions 
 
 #### 3.2.1 Account History
+
+#### 3.2.2 Transaction Confirmation
