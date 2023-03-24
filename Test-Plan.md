@@ -134,6 +134,53 @@ To access the system, a user name and password are required. Then, a verificatio
 
 #### 3.1.3 Forgot Password
 It is decided on a password of at least 8 characters, one uppercase, one lowercase, at least one symbol, and at least one number.The forgotten password button must be pushed, the system's registered email address must be filled again, and the reset password button must be pressed. Then click the e-mail's provided link.
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>ID</th>
+    <th>3.1.3</th>
+   
+  <tr>
+    <td>Purpose</td>
+    <td>Reset password.</td>
+    
+  </tr>
+  <tr>
+    <td>Requirements</td>
+    <td>-</td>
+    
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>Low</td>
+    
+  </tr>
+  <tr>
+    <td>Estimated Time Needed</td>
+    <td>3 min</td>
+    
+  </tr>
+  <tr>
+    <td>Dependencey</td>
+    <td>E-mail entered by user must exist and valid.</td>
+    
+  </tr>
+  <tr>
+    <td>Procedure</td>
+    <td>User will fill e-mail part and click reset password button.</td>
+    
+  </tr>
+</table>
+
+</body>
+</html>
+
 
 #### 3.1.4 Change Password
 It is decided on a password of at least 8 characters, one uppercase, one lowercase, at least one symbol, and at least one number.A confirmation link must be clicked on the system-entered email address before the password may indeed be changed.
