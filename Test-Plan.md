@@ -85,6 +85,53 @@ Each user must have a username, email address, and phone number in order to regi
 #### 3.1.2 Login Page
 To access the system, a user name and password are required. Then, a verification code to be delivered to the phone or e-mail must be typed into the system.
 
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>ID</th>
+    <th>3.1.2</th>
+   
+  <tr>
+    <td>Purpose</td>
+    <td>Login into the system.</td>
+    
+  </tr>
+  <tr>
+    <td>Requirements</td>
+    <td>-</td>
+    
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>Medium</td>
+    
+  </tr>
+  <tr>
+    <td>Estimated Time Needed</td>
+    <td>1 min</td>
+    
+  </tr>
+  <tr>
+    <td>Dependencey</td>
+    <td>User account must exist.</td>
+    
+  </tr>
+  <tr>
+    <td>Procedure</td>
+    <td>Enter valid and matched username, e-mail and password.</td>
+    
+  </tr>
+</table>
+
+</body>
+</html>
+
 #### 3.1.3 Forgot Password
 
 #### 3.1.4 Change Password
