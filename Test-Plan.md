@@ -99,7 +99,7 @@ To access the system, a user name and password are required. Then, a verificatio
    
   <tr>
     <td>Purpose</td>
-    <td>Login into the system.</td>
+    <td>Login to the system.</td>
     
   </tr>
   <tr>
@@ -185,11 +185,57 @@ It is decided on a password of at least 8 characters, one uppercase, one lowerca
 #### 3.1.4 Change Password
 It is decided on a password of at least 8 characters, one uppercase, one lowercase, at least one symbol, and at least one number.A confirmation link must be clicked on the system-entered email address before the password may indeed be changed.
 
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>ID</th>
+    <th>3.1.4</th>
+   
+  <tr>
+    <td>Purpose</td>
+    <td>Change password.</td>
+    
+  </tr>
+  <tr>
+    <td>Requirements</td>
+    <td>-</td>
+    
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>Low</td>
+    
+  </tr>
+  <tr>
+    <td>Estimated Time Needed</td>
+    <td>3 min</td>
+    
+  </tr>
+  <tr>
+    <td>Dependencey</td>
+    <td>Login to the system and press profile page.Then choose password sub page and fill current password.</td>
+    
+  </tr>
+  <tr>
+    <td>Procedure</td>
+    <td>User will fill current password part and create a new password.Then user must confirm new password and click update password button.</td>
+    
+  </tr>
+</table>
+
+</body>
+</html>
+
 #### 3.1.5 Crypto Currency List
 
-#### 3.1.6 Date and Time Update
 
-#### 3.1.7 Test Cases
+
 
 ### 3.2 Test for Wallet Transactions 
 
@@ -197,4 +243,4 @@ It is decided on a password of at least 8 characters, one uppercase, one lowerca
 
 #### 3.2.2 Transaction Confirmation
 
-#### 3.2.3 Test Cases
+
