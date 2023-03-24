@@ -59,8 +59,6 @@ tr:nth-child(even) {
 </head>
 <body>
 
-<h2>HTML Table</h2>
-
 <table>
   <tr>
     <th>ID</th>
