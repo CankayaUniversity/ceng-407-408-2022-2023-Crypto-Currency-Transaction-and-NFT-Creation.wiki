@@ -103,4 +103,3 @@ Here is a list of all corresponding test cases for the given features.
 #### 3.2.2 Transaction Confirmation
 
 #### 3.2.3 Test Cases
-Here is a list of all corresponding test cases for the given features.
