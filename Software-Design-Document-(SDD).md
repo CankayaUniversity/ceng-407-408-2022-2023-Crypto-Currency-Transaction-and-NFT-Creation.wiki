@@ -81,7 +81,7 @@ Our third layer, the database layer stores data and sends these data to the appl
 ![Transaction buy activity diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/transaction_send_activity.png)
 ### 3.2.2 SEQUENCE DIAGRAMS
 #### 3.2.2.1. REGISTER SEQUENCE DIAGRAM
-![Register sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/register%20sequence.png)
+![Register sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/register%20sequence%20diagram.png)
 #### 3.2.2.2. LOG IN & LOG OUT SEQUENCE DIAGRAMS
 ##### 3.2.2.2.1 LOG IN SEQUENCE DIAGRAM
 ![Log in sequence diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/login%20sequence.jpg)
