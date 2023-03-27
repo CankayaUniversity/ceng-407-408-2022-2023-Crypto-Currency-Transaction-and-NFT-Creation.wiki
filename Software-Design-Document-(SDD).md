@@ -22,11 +22,7 @@ The purpose of this document is to provide comprehensive information on the key 
     <td>Blockchain is a method of recording information that makes it impossible or difficult for the system to be changed, hacked, or manipulated.</td>
    
   </tr>
-   <tr>
-    <td>Web 3.0</td>
-    <td>The third generation of the internet focused on decentralization and semantic learning.</td>
-    
-  </tr>
+
   <tr>
     <td>Cyrpto-Currency</td>
     <td>A Cryptocurrency is just like a normal currency(a unit of storage and account and a means of exсhаnge) but in a digital platform and accepted universally.</td>
@@ -37,11 +33,7 @@ The purpose of this document is to provide comprehensive information on the key 
     <td>A cryptocurrency wallet is an account with software, hardware, and the owner's private key that may be used to purchase, sell, and (in most cases) sign transactions for the NFTs that were introduced to the world with the first cryptocurrency, Bitcoin.</td>
    
   </tr>
-  <tr>
-    <td>Hot Wallet</td>
-    <td>Hot wallets are cryptocurrency wallets that are connected to the internet.</td>
-   
-  </tr>
+ 
   <tr>
     <td>Non-Fungible Tokens (NFT's)</td>
     <td>NFTs are digital assets and a unit of data stored on the blockchain that are not interchangeable because they are unique.</td>
