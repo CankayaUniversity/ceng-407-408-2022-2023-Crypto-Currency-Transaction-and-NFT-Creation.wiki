@@ -68,7 +68,7 @@ Our third layer, the database layer stores data and sends these data to the appl
 ## 3.2 SYSTEM MODELLING
 ### 3.2.1 ACTIVITY DIAGRAMS
 #### 3.2.1.1. REGISTER ACTIVITY DIAGRAM
-![Register Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/Register%20Acrivity%20Diagrams.png)
+![Register Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/Register%20Acrivity%20Diagrams.png)
 #### 3.2.1.2. LOG IN & LOG OUT ACTIVITY DIAGRAMS
 ##### 3.2.1.2.1 LOG IN ACTIVITY DIAGRAM
 ![LOG IN ACTIVITY DIAGRAM](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/SDD%20Drawings/login_activitiy_diagram.jpg)
