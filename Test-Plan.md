@@ -26,7 +26,7 @@ The usage status of Crypto-currency wallet users specified in the SRS document w
 ### 1.3 Scope
 This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.
 
-# 2. Features to be Tested
+# 2. Features to Be Tested
 Each of the significant aspects that will be tested is listed below along with a brief description. A Test Design Specification will be added for each significant feature.
 
 # 3.Test Design Specifications
@@ -83,7 +83,7 @@ Each user must have a username and e-mail address in order to register in the sy
 </html>
 
 #### 3.1.2 Login Page
-To access the system, a user name and password are required. Then, a verification code to be delivered to the phone or e-mail must be typed into the system.
+To access the system, a user name and password are required. Then, a verification code to be delivered to the e-mail must be typed into the system.
 
 <!DOCTYPE html>
 <html>
