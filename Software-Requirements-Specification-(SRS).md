@@ -105,7 +105,7 @@ Because the many components of the system are dispersed, communication between t
 
 ## 3.2.Functional Requirements 
 ### 3.2.1.Profile Management Use Case
-![Use case diagram for Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/usecase%203.2.1.png)
+![Use Case Diagram for Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/Profile%20Management%20Use%20Case.png)
 * Users are only limited to open one account.
 * Users have the ability to log in and out of the system.
 * When users log in to the system, a confirmation code is received via e-mail.
