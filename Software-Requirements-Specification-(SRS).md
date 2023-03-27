@@ -74,12 +74,10 @@ We have intended to develop the project using agile methodology, which is an ite
 ## 2.2.User Characteristic
 ### 2.2.1.Users
 * Users must be over the age of 18.
-* To use this website, users must have access to a computer(with camera), the internet, and a browser.
-* Users must first register with a valid email address and personal phone number in order to access the website. 
+* To use this website, users must have access to a computer, the internet and a browser.
+* Users must first register with a valid e-mail address in order to access the website. 
 * During registration, a valid password should also be created.
-* A message and e-mail verification code must be entered into the system during the registration process and subsequent logins.
-* During the registration process, the system requests a front and back ID or driver's license photo in jpeg, png or pdf format.
-* Users must scan their faces from the computer camera in a bright atmosphere after uploading their login details.
+* An e-mail verification code must be entered into the system during the registration process and subsequent logins.
 * Users must have a bank account in their own name, and the iban provided by the system can only transact with the iban of the user's bank account on their behalf.
 * Users must know English.
 ### 2.2.2.Admin 
@@ -110,13 +108,11 @@ Because the many components of the system are dispersed, communication between t
 ![Use case diagram for Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/usecase%203.2.1.png)
 * Users are only limited to open one account.
 * Users have the ability to log in and out of the system.
-* When users log in to the system, a confirmation code is received via message and e-mail.
+* When users log in to the system, a confirmation code is received via e-mail.
 * The last login information, the user ID assigned to the user, and the user's current assets are presented when the system is accessed.
 ### 3.2.2.Options Menu Use Case for Setting 
 ![Use case diagram for Options Menu for Setting](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/Usecase%203.2.2.jpg)
-* Users can set options such as currency and time zone from the options section.
 * If a user wishes to change their password, confirmation via e-mail is required. The link in the e-mail is used to reset the password.
-* For account security, when users log in from different devices, an e-mail notification is sent to the account owner. The devices section of the user account contains information such as location, device, time, and date.
 * Users are given the right to delete their account.
 
 ### 3.2.3. Sending/Buying Transaction Use Case Settings
@@ -133,14 +129,11 @@ Because the many components of the system are dispersed, communication between t
 * Our Crypto wallet, on the other hand, will be accessible through Internet browsers such as Google Chrome, Safari, and Firefox.
 ### 3.3.2.Performance
 * When user wants to accesses his/her private key(s), the system must inform user about how to protect their private key(s) and why private key is important.
-* The system must show the user only the crypto wallet that they chose, if they have more than one wallets in their account, these wallets should not be visible unless they want to view them.
 * If our user purchases more than one crypto-currency from the same blockchain, the system must also show their balance from their wallets specified to the blockchain at hand.
 * User can withdraw a limited amount(50 million $ per a day) of currency. 
-### 3.4.3.Usability
+### 3.3.3.Usability
 * System sends user verification code before any purchases of crypto-currencies.
 * System lets user to choose their notification method(s) for different notifications before creating an account or from options menu.
-### 3.3.4.Adaptability 
-### 3.3.5.Scalability 
 
 ## 3.4.Safety Requirement 
 The system must protect user data, and keys, both public and private (blockchain).
