@@ -96,11 +96,13 @@ Our third layer, the database layer stores data and sends these data to the appl
 We designed sample User Interfaces for the key concepts of our web application. These UI pages are just to give an idea about how our web page operates within itself, as a result, these sample designs do not represent our final product.
 ## 4.1. Home Page
 ![Sample Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Home_page.PNG)
-## 4.2. Login Page
+## 4.2. Register Page
+![Sample Login Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/login_page.png)
+## 4.3. Login Page
 ![Sample Login Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/login_page.png)
 
 **Note:** Our Register Page will also have a similar architecture compared to our login page.
-## 4.3. Wallet Page
+## 4.4. Wallet Page
 ![Sample Wallet Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Wallet_page.png)
 # 5. References
 [1]Nethereum. (n.d.). Nethereum. Retrieved January 3, 2023, from https://nethereum.com/
