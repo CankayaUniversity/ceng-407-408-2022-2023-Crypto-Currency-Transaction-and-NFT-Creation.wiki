@@ -95,7 +95,7 @@ Our third layer, the database layer stores data and sends these data to the appl
 # 4.User Interface (UI) Design
 We designed sample User Interfaces for the key concepts of our web application. These UI pages are just to give an idea about how our web page operates within itself, as a result, these sample designs do not represent our final product.
 ## 4.1. Home Page
-![Sample Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Home_page.png)
+![Sample Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Home_page.PNG)
 ## 4.2. Login Page
 ![Sample Login Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/login_page.png)
 
