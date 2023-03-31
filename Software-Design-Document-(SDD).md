@@ -101,7 +101,7 @@ We designed sample User Interfaces for the key concepts of our web application. 
 ## 4.3. Login Page
 ![Sample Login Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Login_page.PNG)
 ## 4.4. Wallet Page
-![Sample Wallet Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Wallet_page.png)
+![Sample Wallet Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/UI%20DESIGN/Wallet_page.PNG)
 # 5. References
 [1]Nethereum. (n.d.). Nethereum. Retrieved January 3, 2023, from https://nethereum.com/
 
