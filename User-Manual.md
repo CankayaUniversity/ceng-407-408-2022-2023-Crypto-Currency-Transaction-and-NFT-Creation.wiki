@@ -1,3 +1,3 @@
-# Login/Register Page
-# Transaction Page
-# All Transactions Information
+## Login/Register Page
+## Transaction Page
+## All Transactions Information
