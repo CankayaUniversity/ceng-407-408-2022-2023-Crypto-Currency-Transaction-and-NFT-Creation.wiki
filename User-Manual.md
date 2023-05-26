@@ -1,6 +1,10 @@
 ## Login/Register Page
 This page displays the wallet's registration and login pages.
 
+[Login Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/User%20Manual%20Screenshots/loginPagee.png)
+
+[Register Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/User%20Manual%20Screenshots/registerPage.png)
+
 ## Transaction Page
 This page allows you to transmit tokens by linking to your MetaMask account address.
 
