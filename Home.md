@@ -22,7 +22,7 @@ We believe that this project will teach us about the fundamentals of how blockch
 ***
 * [Project Web Page ](https://aktuyeylul99.wixsite.com/cryptocurrproject)
 * [Project Work Plan Ceng 408 ](https://docs.google.com/spreadsheets/d/1Jea7nQpbi5798IWrYa8T8qFRUbJlW3_6ufi2kcimKf0/edit?pli=1#gid=0)
-* [Project Report Ceng 408] (https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Project-Report(CENG-408))
+* [Project Report Ceng 408](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Project-Report(CENG-408))
 * [Test Plan & Result (Test Design Specification)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Test-Plan&Result)
 * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/User-Manual)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Literature-Review)
