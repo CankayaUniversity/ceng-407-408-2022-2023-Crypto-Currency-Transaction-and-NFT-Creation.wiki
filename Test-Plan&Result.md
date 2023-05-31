@@ -54,7 +54,7 @@ Each user must have a username and e-mail address in order to register in the sy
   </tr>
   <tr>
     <td>Requirements</td>
-    <td>A valid credit card.</td>
+    <td>A valid e-mail address.</td>
     
   </tr>
   <tr>
@@ -74,7 +74,7 @@ Each user must have a username and e-mail address in order to register in the sy
   </tr>
   <tr>
     <td>Procedure</td>
-    <td>Enter valid username, e-mail and password.</td>
+    <td>Enter valid name-surname, e-mail and password.</td>
     
   </tr>
 </table>
@@ -83,7 +83,7 @@ Each user must have a username and e-mail address in order to register in the sy
 </html>
 
 #### 3.1.2 Login Page
-To access the system, a user name and password are required. Then, a verification code to be delivered to the e-mail must be typed into the system.
+To access the system, an e-mail address and password are required. 
 
 <!DOCTYPE html>
 <html>
@@ -124,7 +124,7 @@ To access the system, a user name and password are required. Then, a verificatio
   </tr>
   <tr>
     <td>Procedure</td>
-    <td>Enter valid and matched username, e-mail and password.</td>
+    <td>Enter valid and matched e-mail and password.</td>
     
   </tr>
 </table>
@@ -133,7 +133,7 @@ To access the system, a user name and password are required. Then, a verificatio
 </html>
 
 #### 3.1.3 Forgot Password
-It is decided on a password of at least 8 characters, one uppercase, one lowercase, at least one symbol, and at least one number.The forgotten password button must be pushed, the system's registered email address must be filled again, and the reset password button must be pressed. Then click the e-mail's provided link.
+It is decided on a password of at least 8 characters, one uppercase, one lowercase, at least one symbol, and at least one number.The forgotten password button must be pushed, the system's registered e-mail address must be filled again, and the reset password button must be pressed. Then click the e-mail's provided link.
 <!DOCTYPE html>
 <html>
 <head>
@@ -183,7 +183,7 @@ It is decided on a password of at least 8 characters, one uppercase, one lowerca
 
 
 #### 3.1.4 Change Password
-It is decided on a password of at least 8 characters, one uppercase, one lowercase, at least one symbol, and at least one number.A confirmation link must be clicked on the system-entered email address before the password may indeed be changed.
+It is decided on a password of at least 8 characters, one uppercase, one lowercase, at least one symbol, and at least one number.A confirmation link must be clicked on the system-entered e-mail address before the password may indeed be changed.
 
 <!DOCTYPE html>
 <html>
