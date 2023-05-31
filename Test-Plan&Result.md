@@ -232,15 +232,105 @@ It is decided on a password of at least 8 characters, one uppercase, one lowerca
 </body>
 </html>
 
-#### 3.1.5 Crypto Currency List
-
-
 
 
 ### 3.2 Test for Wallet Transactions 
 
-#### 3.2.1 Account History
+#### 3.2.1 Transaction
 
-#### 3.2.2 Transaction Confirmation
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>ID</th>
+    <th>3.2.1</th>
+   
+  <tr>
+    <td>Purpose</td>
+    <td>Token Transaction .</td>
+    
+  </tr>
+  <tr>
+    <td>Requirements</td>
+    <td> An wallet address transfer to.</td>
+    
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>High</td>
+    
+  </tr>
+  <tr>
+    <td>Estimated Time Needed</td>
+    <td>3-5 min</td>
+    
+  </tr>
+  <tr>
+    <td>Dependencey</td>
+    <td>Login to the system and connect to MetaMask wallet account.</td>
+    
+  </tr>
+  <tr>
+    <td>Procedure</td>
+    <td>User connects to a valid MetaMask wallet account.Then user must provide another wallet address for transfer and amount of token.</td>
+    
+  </tr>
+</table>
+
+</body>
+</html>
+
+#### 3.2.2 Transaction History 
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>ID</th>
+    <th>3.2.2</th>
+   
+  <tr>
+    <td>Purpose</td>
+    <td>To view latest transactions.</td>
+    
+  </tr>
+  <tr>
+    <td>Requirements</td>
+    <td>-</td>
+    
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>Medium</td>
+    
+  </tr>
+  <tr>
+    <td>Estimated Time Needed</td>
+    <td>1 min</td>
+    
+  </tr>
+  <tr>
+    <td>Dependencey</td>
+    <td>Login to the system.</td>
+    
+  </tr>
+  <tr>
+    <td>Procedure</td>
+    <td>User slides transaction pages and reaches latest transactions.</td>
+    
+  </tr>
+</table>
+
+</body>
+</html>
 
 
