@@ -20,11 +20,12 @@ We believe that this project will teach us about the fundamentals of how blockch
 # Contents
 
 ***
+* [Project Web Page ](https://aktuyeylul99.wixsite.com/cryptocurrproject)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Literature-Review)
 * [Ceng 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Project-Presentation-(CENG-407))
 * [Ceng 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Project-Report-(CENG-407))
 * [Project Work Plan Ceng 407 ](https://docs.google.com/spreadsheets/d/1qrYZjfnABvuExdBugc5T7fVvOBD0ewJ8/edit#gid=352128082)
-* [Project Web Page ](https://aktuyeylul99.wixsite.com/cryptocurrproject)
+
 * [Project Work Plan Ceng 408 ](https://docs.google.com/spreadsheets/d/1Jea7nQpbi5798IWrYa8T8qFRUbJlW3_6ufi2kcimKf0/edit?pli=1#gid=0)
 * [SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Software-Design-Document-(SDD))
 * [SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/wiki/Software-Requirements-Specification-(SRS))
