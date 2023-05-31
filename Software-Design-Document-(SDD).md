@@ -56,10 +56,10 @@ For our Crypto wallet we decided to design a web application which acts as a wal
 ***
 ## 3.1. ARCHITECTURAL DESIGN
 ### **Web Server:** 
-The web layer allows users to interact with the web wallet. We will use RazorPages provided by Visual Studio to design the Web layer.
+The web layer allows users to interact with the web wallet. We will use Vite provided by Visual Studio Code to design the Web layer.
 
 ### **Application Server:** 
-Our application server is our second application layer. It will control our Web Server, connect to the Ethereum Blockchain to handle transactions and it will communicate with our Data Server. We will use Visual Studio's ASP.NET services to develop our Application Server.
+Our application server is our second application layer. It will control our Web Server, connect to the Ethereum Blockchain to handle transactions and it will communicate with our Data Server. We will use Visual Studio Code's Vite+React services to develop our Application Server.
 
 ### **Data Server:** 
 Our third layer, the database layer stores data and sends these data to the application server when needed. We aim to use Mongo DB as a Database server.
