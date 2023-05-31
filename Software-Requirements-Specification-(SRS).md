@@ -73,12 +73,9 @@ We have intended to develop the project using agile methodology, which is an ite
 * The best product is generally produced by a group with enhanced organizational and communication skills.
 ## 2.2.User Characteristic
 ### 2.2.1.Users
-* Users must be over the age of 18.
 * To use this website, users must have access to a computer, the internet and a browser.
 * Users must first register with a valid e-mail address in order to access the website. 
 * During registration, a valid password should also be created.
-* An e-mail verification code must be entered into the system during the registration process and subsequent logins.
-* Users must have a bank account in their own name, and the iban provided by the system can only transact with the iban of the user's bank account on their behalf.
 * Users must know English.
 ### 2.2.2.Admin 
 
@@ -89,14 +86,14 @@ Crypto wallets cannot have admins and crypto-currencies and NFT's cannot own any
 ## 3.1.External Interface Requirements
 
 ### 3.1.1.User interfaces
-The user interface of the system (Crypto-Currency-Transaction and NFT Creation) is simple and easy to understand. The user interface will be any web browser for the crypto wallet. Additionally, our website is compatible with tablets and mobile phones running Android and iOS.For access to the system, a registration process will be required. Users must be at least 18 years old to sign up. Users also need to have access to the internet, a computer with a camera, a valid personal phone number, and an active e-mail address.Users can sign up for the system by establishing a strong password using information such as their names, last names, genders, phone numbers, and e-mail addresses. Users must enter their IBAN addresses into the system after logging in, assuming they are correct and in their own names.According on user preference, a security code is delivered to users' e-mail addresses or phones each time they enter into the system. Users can use the security code in addition to their passwords to access the system.
+The user interface of the system (Crypto-Currency-Transaction and NFT Creation) is simple and easy to understand. The user interface will be any web browser for the crypto wallet. Additionally, our website is compatible with tablets and mobile phones running Android and iOS. For access to the system, a registration process will be required. Users also need to have access to the internet, a computer, an active e-mail address. Users can sign up for the system by establishing a strong password using information such as their names, last names, and e-mail addresses. 
 
 ### 3.1.2.Hardware interfaces
 As a web system, this system can be used on computer's, mobile devices, and tablets. Our technology offers support for online video and audio. The hardware supports for these is present on the system.
 
 ### 3.1.3.Software interfaces
 
-Since the system will operate online, it supports all web browsers. For storing user data, SQL database management systems are used.SQL, a database management technology, allows for rapid data management. Blockchain is an open source computer program that is used to ensure system security.Crypto wallet, crypto money, and NFT were all constructed using the.NET framework and Microsoft SQL Server. 
+Since the system will operate online, it supports all web browsers. For storing user data, NoSQL Mongo-database management systems are used. NoSQL, a database management technology, allows for rapid data management. Blockchain is an open source computer program that is used to ensure system security. Crypto wallet, crypto token, and NFT were all constructed using the Solidity framework and MongoDB Compass or Atlas. 
 
 ### 3.1.4.Communications interfaces
 
@@ -108,32 +105,31 @@ Because the many components of the system are dispersed, communication between t
 ![Use Case Diagram for Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/Profile%20Management%20Use%20Case.png)
 * Users are only limited to open one account.
 * Users have the ability to log in and out of the system.
-* When users log in to the system, a confirmation code is received via e-mail.
-* The last login information, the user ID assigned to the user, and the user's current assets are presented when the system is accessed.
+
 ### 3.2.2.Options Menu Use Case for Setting 
 ![Use case diagram for Options Menu for Setting](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/Usecase%203.2.2.jpg)
-* If a user wishes to change their password, confirmation via e-mail is required. The link in the e-mail is used to reset the password.
+* Users could change their password. 
 * Users are given the right to delete their account.
 
 ### 3.2.3. Sending/Buying Transaction Use Case Settings
 ![Use case diagram for Transaction for Setting](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/3.2.3.jpg)
-* User can receive and send currencies(50 million $ per a day) from/to other crypto wallets.
+* User can receive and send currencies from/to other crypto wallets.
 * To send currencies to another wallet, user must own the public key of the other wallet.
-* User can choose the transaction amount(max limit is 50 million $).
+* User can choose the transaction amount.
 * User can view transaction information one more time before accepting it if they want to.
 * External wallets can be either external crypto-currency wallets, external online money wallets or Testnet Faucets.
 
 ## 3.3.Software System attributes 
 ### 3.3.1.Portability
-* Our crypto-currency and NFTs will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so no external portability requirements are required.
+* Our crypto-currency and NFT will be accessible from any existing Ethereum wallets and Ethereum Blockchain, so no external portability requirements are required.
 * Our Crypto wallet, on the other hand, will be accessible through Internet browsers such as Google Chrome, Safari, and Firefox.
 ### 3.3.2.Performance
 * When user wants to accesses his/her private key(s), the system must inform user about how to protect their private key(s) and why private key is important.
 * If our user purchases more than one crypto-currency from the same blockchain, the system must also show their balance from their wallets specified to the blockchain at hand.
-* User can withdraw a limited amount(50 million $ per a day) of currency. 
+
 ### 3.3.3.Usability
 * System sends user verification code before any purchases of crypto-currencies.
-* System lets user to choose their notification method(s) for different notifications before creating an account or from options menu.
+
 
 ## 3.4.Safety Requirement 
 The system must protect user data, and keys, both public and private (blockchain).
