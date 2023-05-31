@@ -34,7 +34,7 @@ Each of the significant aspects that will be tested is listed below along with a
 ### 3.1 Test for User Interface
 
 #### 3.1.1 Register Page
-Each user must have a username and e-mail address in order to register in the system. Then, it ought to generate a reliable password.
+Each user must have a name-surname and e-mail address in order to register in the system. Then, it ought to generate a reliable password.
 
 <!DOCTYPE html>
 <html>
@@ -237,6 +237,7 @@ It is decided on a password of at least 8 characters, one uppercase, one lowerca
 ### 3.2 Test for Wallet Transactions 
 
 #### 3.2.1 Transaction
+An valid MetaMask wallet address and enough gas price (test networks get different prices and test tokens) to token transfer are required to have to be successful.
 
 <!DOCTYPE html>
 <html>
@@ -286,6 +287,9 @@ It is decided on a password of at least 8 characters, one uppercase, one lowerca
 </html>
 
 #### 3.2.2 Transaction History 
+
+All transfers made are recorded as day, hour, token value and sender-receiver account.
+
 <!DOCTYPE html>
 <html>
 <head>
