@@ -51,7 +51,7 @@ We examined our functional requirements and the languages out there which suppor
 
 As a result, in order to develop our Crypto-currency, we decided to use Solidify language and we want to release this crypt-currency on a Testnet of Ethereum (ex. Sepholia, Goerli, Rinkeby).
 
-For our Crypto wallet we decided to design a web application which acts as a wallet and can connect to Ethereum Testnet of our choice. In order to develop this, we decided to use ASP.NET to developed our web server and application server, and as a database server, we decided to use MongoDB which is a NoSQL database service.
+For our Crypto wallet we decided to design a web application which acts as a wallet and can connect to Ethereum Testnet of our choice. In order to develop this, we decided to use Vite+React to developed our web server and application server, and as a database server, we decided to use MongoDB which is a NoSQL database service.
 # 3. SYSTEM DESIGN
 ***
 ## 3.1. ARCHITECTURAL DESIGN
