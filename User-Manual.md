@@ -17,4 +17,3 @@ This page displays token transfers done using the Starry Gold Billfold wallet, i
 [Latest Transactions](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/User%20Manual%20Screenshots/latest%20trans.png)
 
 [NFT](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/User%20Manual%20Screenshots/NFT.png)
-(https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/User%20Manual%20Screenshots/NFT2.png)
