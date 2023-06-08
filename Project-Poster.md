@@ -1,1 +1,1 @@
-Project Poster
+[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/A2-Afis-SGB.jpg)
