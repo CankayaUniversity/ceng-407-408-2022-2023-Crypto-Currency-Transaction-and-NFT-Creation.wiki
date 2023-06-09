@@ -21,7 +21,7 @@ We believe that this project will teach us about the fundamentals of how blockch
 
 ***
 * [Project Presentation Ceng 408](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/Ceng408_Presentation.pdf)
-* [Demo Video]
+* [Demo Video](https://www.youtube.com/watch?v=OZs5rrAAhwY&ab_channel=Buse%C3%87inkaya)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Crypto-Currency-Transaction-and-NFT-Creation/blob/main/A2-Afis-SGB.jpg)
 * [Project Web Page ](https://aktuyeylul99.wixsite.com/cryptocurrproject)
 * [Project Work Plan Ceng 408 ](https://docs.google.com/spreadsheets/d/1Jea7nQpbi5798IWrYa8T8qFRUbJlW3_6ufi2kcimKf0/edit?pli=1#gid=0)
